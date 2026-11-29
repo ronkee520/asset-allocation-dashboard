@@ -456,47 +456,47 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "AMD",
       "pe": 91.103,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "AMZN",
       "pe": 20.265,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "GOOGL",
       "pe": 14.181,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "MSFT",
       "pe": 25.669,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "NVDA",
       "pe": 16.095,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "PLTR",
       "pe": 112.529,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "TSM",
       "pe": 22.186,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-11-28T17:02:34Z",
+  "valuation_generated_at": "2026-11-29T01:29:47Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,27 +671,27 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.65533,
-      "change_pct": 0.010669279,
-      "previous_close": 6.65462,
+      "price": 6.65531,
+      "change_pct": -0.00060102023,
+      "previous_close": 6.65535,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.09476,
-      "change_pct": 0.11156428,
-      "previous_close": 1.09354,
+      "price": 1.0942,
+      "change_pct": -0.011879415,
+      "previous_close": 1.09433,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 159.57295,
-      "change_pct": 0.0029955849,
-      "previous_close": 159.56817,
+      "price": 159.55993,
+      "change_pct": 0.003083576,
+      "previous_close": 159.55501,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     }
@@ -5745,7 +5745,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -10818,7 +10818,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "FMP复权日线",
@@ -15891,7 +15891,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -20964,7 +20964,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -26037,7 +26037,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -31110,7 +31110,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -36183,7 +36183,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -41256,7 +41256,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -46329,7 +46329,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -51402,7 +51402,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -51416,7 +51416,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
           "start_date": "2026-09-03",
           "end_date": "2026-11-27",
           "mean_deviation_pct": 0.0025,
-          "max_deviation_pct": 0.0046,
+          "max_deviation_pct": 0.0047,
           "latest_deviation_pct": 0.0,
           "mean_return_deviation_bp": 0.01,
           "max_return_deviation_bp": 0.27,
@@ -56475,7 +56475,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -61548,7 +61548,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -66621,7 +66621,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -71694,7 +71694,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -76762,12 +76762,12 @@ window.__ASSET_DASHBOARD_DATA__ = {
         },
         {
           "date": "2026-11-27",
-          "close": 134.039993
+          "close": 134.070007
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-11-28",
+      "refresh_date": "2026-11-29",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -76780,16 +76780,16 @@ window.__ASSET_DASHBOARD_DATA__ = {
           "common_points": 60,
           "start_date": "2026-09-03",
           "end_date": "2026-11-27",
-          "mean_deviation_pct": 0.0156,
+          "mean_deviation_pct": 0.0152,
           "max_deviation_pct": 0.1304,
-          "latest_deviation_pct": 0.0224,
-          "mean_return_deviation_bp": 0.26,
+          "latest_deviation_pct": 0.0,
+          "mean_return_deviation_bp": 0.22,
           "max_return_deviation_bp": 13.1,
           "status": "pass"
         }
       ],
       "validation_window": 60,
-      "source_note": "Twelve Data复权日线为计算主序列；Yahoo Finance复权日线交叉验证，近60个共同交易日均值偏差0.02%、最大偏差0.13%，日收益均差0.26bp",
+      "source_note": "Twelve Data复权日线为计算主序列；Yahoo Finance复权日线交叉验证，近60个共同交易日均值偏差0.02%、最大偏差0.13%，日收益均差0.22bp",
       "data_status": "online"
     }
   ],
@@ -107022,7 +107022,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-11-28T17:02:34Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "OpenAI",
@@ -107034,7 +107034,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-11-28T17:02:34Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "OpenAI",
@@ -107046,7 +107046,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-11-28T17:02:34Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "Anthropic",
@@ -107058,7 +107058,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "Anthropic",
@@ -107070,7 +107070,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "Anthropic",
@@ -107082,7 +107082,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "Anthropic",
@@ -107094,7 +107094,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:48Z"
     },
     {
       "provider": "Google",
@@ -107118,7 +107118,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:49Z"
     },
     {
       "provider": "Google",
@@ -107130,7 +107130,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:35Z"
+      "verified_at": "2026-11-29T01:29:49Z"
     },
     {
       "provider": "xAI",
@@ -107142,7 +107142,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-11-28T17:02:36Z"
+      "verified_at": "2026-11-29T01:29:49Z"
     },
     {
       "provider": "xAI",
@@ -107244,7 +107244,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "上游",
@@ -107260,7 +107260,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "中游",
@@ -107276,7 +107276,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "中游",
@@ -107292,7 +107292,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "中游",
@@ -107308,7 +107308,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "下游",
@@ -107324,7 +107324,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "下游",
@@ -107340,7 +107340,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     },
     {
       "segment": "材料",
@@ -107356,7 +107356,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-11-28T17:02:34Z"
+      "as_of": "2026-11-29T01:29:47Z"
     }
   ],
   "event_calendar": [
@@ -107654,8 +107654,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-11-28T17:02:38Z",
-  "generated_at": "2026-11-28T17:02:38Z",
+  "pricing_generated_at": "2026-11-29T01:29:52Z",
+  "generated_at": "2026-11-29T01:29:52Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -107664,138 +107664,138 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:04Z",
-      "latency_ms": 9086
+      "updated_at": "2026-11-29T01:25:44Z",
+      "latency_ms": 11861
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:05Z",
-      "latency_ms": 315
+      "updated_at": "2026-11-29T01:25:44Z",
+      "latency_ms": 323
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:05Z",
-      "latency_ms": 0
+      "updated_at": "2026-11-29T01:25:46Z",
+      "latency_ms": 1994
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:15Z",
-      "latency_ms": 9569
+      "updated_at": "2026-11-29T01:25:55Z",
+      "latency_ms": 8115
     },
     {
       "key": "eia_energy",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:16Z",
-      "latency_ms": 402
+      "updated_at": "2026-11-29T01:25:55Z",
+      "latency_ms": 177
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:16Z",
-      "latency_ms": 0,
+      "updated_at": "2026-11-29T01:28:34Z",
+      "latency_ms": 158586,
       "message": "主源：Twelve Data复权日线；近60日多源核验 15/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:17Z",
-      "latency_ms": 430
+      "updated_at": "2026-11-29T01:28:35Z",
+      "latency_ms": 405
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:30Z",
-      "latency_ms": 13603
+      "updated_at": "2026-11-29T01:28:46Z",
+      "latency_ms": 10809
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:31Z",
-      "latency_ms": 48
+      "updated_at": "2026-11-29T01:28:46Z",
+      "latency_ms": 57
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:46Z",
-      "latency_ms": 14680,
+      "updated_at": "2026-11-29T01:29:01Z",
+      "latency_ms": 14518,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "cached",
-      "updated_at": "2026-11-28T08:11:19Z",
+      "updated_at": "2026-11-28T17:02:38Z",
       "message": "HTTPError"
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:47Z",
-      "latency_ms": 435
+      "updated_at": "2026-11-29T01:29:02Z",
+      "latency_ms": 200
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-11-28T17:01:48Z",
-      "latency_ms": 706
+      "updated_at": "2026-11-29T01:29:02Z",
+      "latency_ms": 607
     },
     {
       "key": "gdelt_news",
-      "status": "online",
-      "updated_at": "2026-11-28T17:02:33Z",
-      "latency_ms": 45054
+      "status": "cached",
+      "updated_at": "2026-11-28T17:02:38Z",
+      "message": "ValueError"
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-11-28T08:11:19Z",
+      "updated_at": "2026-11-28T17:02:38Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-11-28T17:02:34Z",
+      "updated_at": "2026-11-29T01:29:48Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-11-28T17:02:34Z",
+      "updated_at": "2026-11-29T01:29:48Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-11-28T17:02:35Z",
-      "latency_ms": 332,
+      "updated_at": "2026-11-29T01:29:48Z",
+      "latency_ms": 372,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-11-28T17:02:35Z",
-      "latency_ms": 462,
+      "updated_at": "2026-11-29T01:29:49Z",
+      "latency_ms": 587,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-11-28T17:02:36Z",
-      "latency_ms": 200,
+      "updated_at": "2026-11-29T01:29:49Z",
+      "latency_ms": 253,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-11-28T17:02:36Z",
+      "updated_at": "2026-11-29T01:29:50Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-11-28T17:02:38Z",
+      "updated_at": "2026-11-29T01:29:51Z",
       "message": "ValueError"
     }
   ]
