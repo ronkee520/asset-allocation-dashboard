@@ -70,7 +70,7 @@
       "pe": null,
       "price_avg_50": 311.3536,
       "price_avg_200": 335.84064,
-      "market_cap": 3471338508703.0005,
+      "market_cap": 3466855056347.0005,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL"
@@ -282,7 +282,7 @@
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL",
       "price_avg_50": 311.3536,
       "price_avg_200": 335.84064,
-      "market_cap": 3471338508703.0005,
+      "market_cap": 3466855056347.0005,
       "exchange": "NASDAQ"
     },
     {
@@ -496,7 +496,7 @@
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-06T01:52:29Z",
+  "valuation_generated_at": "2026-12-06T13:46:54Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,8 +671,8 @@
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.66941,
-      "change_pct": -0.0002998757,
+      "price": 6.67913,
+      "change_pct": 0.14543972,
       "previous_close": 6.66943,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -680,8 +680,8 @@
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.08308,
-      "change_pct": 0.012927771,
+      "price": 1.08243,
+      "change_pct": -0.047094022,
       "previous_close": 1.08294,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -689,8 +689,8 @@
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 160.69888,
-      "change_pct": 0.0029497031,
+      "price": 160.69386,
+      "change_pct": -0.00017424406,
       "previous_close": 160.69414,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -76801,17 +76801,12 @@
       "market": "COMEX",
       "unit": "美元/盎司",
       "price": 3783.300048828125,
-      "volume": 217253.0,
+      "volume": 191479.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/GC=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 4243.0,
-          "volume": 193599.0
-        },
         {
           "date": "2025-12-08",
           "close": 4217.7001953125,
@@ -78060,7 +78055,7 @@
         {
           "date": "2026-12-04",
           "close": 3783.300048828125,
-          "volume": 217253.0
+          "volume": 191479.0
         }
       ],
       "change_1d": 0.3288378584822116,
@@ -78077,18 +78072,13 @@
       "category": "贵金属",
       "market": "COMEX",
       "unit": "美元/盎司",
-      "price": 45.68299865722656,
-      "volume": 749.0,
+      "price": 46.12300109863281,
+      "volume": 82889.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/SI=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 58.422000885009766,
-          "volume": 284.0
-        },
         {
           "date": "2025-12-08",
           "close": 57.77899932861328,
@@ -79336,15 +79326,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 45.68299865722656,
-          "volume": 749.0
+          "close": 46.12300109863281,
+          "volume": 82889.0
         }
       ],
-      "change_1d": -0.5291121313871994,
-      "change_20d": -12.539970588424321,
-      "change_60d": -28.935658816838504,
-      "volatility_20d": 58.619561263636086,
-      "range_percentile": 7.505198381484046,
+      "change_1d": 0.4289561828107802,
+      "change_20d": -11.697586603185028,
+      "change_60d": -28.251192285818185,
+      "volatility_20d": 58.72768639034929,
+      "range_percentile": 8.091649332796628,
       "range_low": 40.051998138427734,
       "range_high": 115.08000183105469
     },
@@ -79354,18 +79344,13 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 1351.0999755859375,
-      "volume": 0.0,
+      "price": 1349.5999755859375,
+      "volume": 27509.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/PL=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 1655.0,
-          "volume": 0.0
-        },
         {
           "date": "2025-12-08",
           "close": 1655.0,
@@ -80613,15 +80598,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 1351.0999755859375,
-          "volume": 0.0
+          "close": 1349.5999755859375,
+          "volume": 27509.0
         }
       ],
-      "change_1d": -0.27310843732165635,
-      "change_20d": -11.368410263227124,
-      "change_60d": -24.817762286963664,
-      "volatility_20d": 41.00501698490007,
-      "range_percentile": 6.809432618508422,
+      "change_1d": -0.3838258824012786,
+      "change_20d": -11.466809631895236,
+      "change_60d": -24.901230097345827,
+      "volatility_20d": 40.99676438684797,
+      "range_percentile": 6.716322741807024,
       "range_low": 1241.4000244140625,
       "range_high": 2852.39990234375
     },
@@ -80631,18 +80616,13 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 956.2999877929688,
-      "volume": 5.0,
+      "price": 967.0,
+      "volume": 9504.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/PA=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 1472.4000244140625,
-          "volume": 29.0
-        },
         {
           "date": "2025-12-08",
           "close": 1483.5999755859375,
@@ -81890,15 +81870,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 956.2999877929688,
-          "volume": 5.0
+          "close": 967.0,
+          "volume": 9504.0
         }
       ],
-      "change_1d": 1.4534280248113873,
-      "change_20d": -8.136408473297907,
-      "change_60d": -25.364867607115194,
-      "volatility_20d": 53.33437149303622,
-      "range_percentile": 9.351659624767802,
+      "change_1d": 2.5885874226651673,
+      "change_20d": -7.1085494716618625,
+      "change_60d": -24.529777323865964,
+      "volatility_20d": 53.9637292347568,
+      "range_percentile": 10.150883765221977,
       "range_low": 831.0999755859375,
       "range_high": 2169.89990234375
     },
@@ -81908,18 +81888,13 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/磅",
-      "price": 5.578000068664551,
-      "volume": 956.0,
+      "price": 5.6554999351501465,
+      "volume": 47065.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/HG=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 5.381999969482422,
-          "volume": 949.0
-        },
         {
           "date": "2025-12-08",
           "close": 5.364500045776367,
@@ -83167,15 +83142,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 5.578000068664551,
-          "volume": 956.0
+          "close": 5.6554999351501465,
+          "volume": 47065.0
         }
       ],
-      "change_1d": -0.7119964691303493,
-      "change_20d": -10.737717971388705,
-      "change_60d": -13.746713126891185,
-      "volatility_20d": 33.69104213933799,
-      "range_percentile": 21.59309351956115,
+      "change_1d": 0.667495628851289,
+      "change_20d": -9.4975216905964,
+      "change_60d": -12.548323357381896,
+      "volatility_20d": 33.94127927150904,
+      "range_percentile": 26.551497643729167,
       "range_low": 5.240499973297119,
       "range_high": 6.803500175476074
     },
@@ -83185,18 +83160,13 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/吨",
-      "price": 2929.25,
-      "volume": 4.0,
+      "price": 2879.25,
+      "volume": 149.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ALI=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 2861.0,
-          "volume": 0.0
-        },
         {
           "date": "2025-12-08",
           "close": 2837.25,
@@ -84444,15 +84414,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 2929.25,
-          "volume": 4.0
+          "close": 2879.25,
+          "volume": 149.0
         }
       ],
-      "change_1d": -0.14487813192431975,
-      "change_20d": -8.738998364358597,
-      "change_60d": -15.124954726548356,
-      "volatility_20d": 25.19397656108755,
-      "range_percentile": 11.578763534753755,
+      "change_1d": -1.849326742798707,
+      "change_20d": -10.296752083495598,
+      "change_60d": -16.57370517928287,
+      "volatility_20d": 25.625878966536646,
+      "range_percentile": 8.085923856095006,
       "range_low": 2763.5,
       "range_high": 4195.0
     },
@@ -84469,11 +84439,6 @@
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/CL=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 60.08000183105469,
-          "volume": 255075.0
-        },
         {
           "date": "2025-12-08",
           "close": 58.880001068115234,
@@ -85740,17 +85705,12 @@
       "market": "ICE",
       "unit": "美元/桶",
       "price": 91.62999725341797,
-      "volume": 17064.0,
+      "volume": 21005.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/BZ=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 63.75,
-          "volume": 26349.0
-        },
         {
           "date": "2025-12-08",
           "close": 62.4900016784668,
@@ -86999,7 +86959,7 @@
         {
           "date": "2026-12-04",
           "close": 91.62999725341797,
-          "volume": 17064.0
+          "volume": 21005.0
         }
       ],
       "change_1d": -1.4095170578612426,
@@ -87017,17 +86977,12 @@
       "market": "NYMEX",
       "unit": "美元/MMBtu",
       "price": 3.5840001106262207,
-      "volume": 226879.0,
+      "volume": 152622.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/NG=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 5.289000034332275,
-          "volume": 376679.0
-        },
         {
           "date": "2025-12-08",
           "close": 4.9120001792907715,
@@ -88276,7 +88231,7 @@
         {
           "date": "2026-12-04",
           "close": 3.5840001106262207,
-          "volume": 226879.0
+          "volume": 152622.0
         }
       ],
       "change_1d": -2.0497351983370216,
@@ -88294,17 +88249,12 @@
       "market": "NYMEX",
       "unit": "美元/加仑",
       "price": 3.4600000381469727,
-      "volume": 47731.0,
+      "volume": 42163.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/HO=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 2.3629000186920166,
-          "volume": 69330.0
-        },
         {
           "date": "2025-12-08",
           "close": 2.2981998920440674,
@@ -89553,7 +89503,7 @@
         {
           "date": "2026-12-04",
           "close": 3.4600000381469727,
-          "volume": 47731.0
+          "volume": 42163.0
         }
       ],
       "change_1d": -3.623854767684176,
@@ -89570,18 +89520,13 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 444.5,
-      "volume": 619.0,
+      "price": 460.25,
+      "volume": 136435.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZC=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 436.75,
-          "volume": 1038.0
-        },
         {
           "date": "2025-12-08",
           "close": 436.25,
@@ -90829,15 +90774,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 444.5,
-          "volume": 619.0
+          "close": 460.25,
+          "volume": 136435.0
         }
       ],
-      "change_1d": -1.2222222222222245,
-      "change_20d": 1.0227272727272751,
-      "change_60d": -13.521400778210113,
-      "volatility_20d": 18.040515257500477,
-      "range_percentile": 30.141843971631204,
+      "change_1d": 2.2777777777777786,
+      "change_20d": 4.602272727272738,
+      "change_60d": -10.457198443579763,
+      "volatility_20d": 18.953465270451332,
+      "range_percentile": 41.312056737588655,
       "range_low": 402.0,
       "range_high": 543.0
     },
@@ -90847,18 +90792,13 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 557.5,
-      "volume": 49.0,
+      "price": 584.5,
+      "volume": 67933.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZW=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 537.5,
-          "volume": 56.0
-        },
         {
           "date": "2025-12-08",
           "close": 536.0,
@@ -92106,15 +92046,15 @@
         },
         {
           "date": "2026-12-04",
-          "close": 557.5,
-          "volume": 49.0
+          "close": 584.5,
+          "volume": 67933.0
         }
       ],
-      "change_1d": -0.7123775601068583,
-      "change_20d": -6.967042136003343,
-      "change_60d": -22.91738679571379,
-      "volatility_20d": 22.13581998647765,
-      "range_percentile": 19.654841802492808,
+      "change_1d": 4.096170970614432,
+      "change_20d": -2.461410095953276,
+      "change_60d": -19.184237815416527,
+      "volatility_20d": 26.8873016271577,
+      "range_percentile": 30.00958772770853,
       "range_low": 506.25,
       "range_high": 767.0
     },
@@ -92125,17 +92065,12 @@
       "market": "CBOT",
       "unit": "美分/蒲式耳",
       "price": 1258.0,
-      "volume": 121151.0,
+      "volume": 91146.0,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZS=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 1105.25,
-          "volume": 140332.0
-        },
         {
           "date": "2025-12-08",
           "close": 1093.75,
@@ -93384,7 +93319,7 @@
         {
           "date": "2026-12-04",
           "close": 1258.0,
-          "volume": 121151.0
+          "volume": 91146.0
         }
       ],
       "change_1d": -0.31695721077654726,
@@ -93408,11 +93343,6 @@
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/KC=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 406.25,
-          "volume": 51.0
-        },
         {
           "date": "2025-12-08",
           "close": 396.04998779296875,
@@ -94668,9 +94598,9 @@
       "change_20d": -1.876233737676114,
       "change_60d": -13.748803445689262,
       "volatility_20d": 30.639906038851215,
-      "range_percentile": 17.021944560772216,
+      "range_percentile": 17.10649809267527,
       "range_low": 244.39999389648438,
-      "range_high": 406.25
+      "range_high": 405.45001220703125
     },
     {
       "symbol": "SB=F",
@@ -94685,11 +94615,6 @@
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/SB=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 14.800000190734863,
-          "volume": 50611.0
-        },
         {
           "date": "2025-12-08",
           "close": 14.819999694824219,
@@ -95963,11 +95888,6 @@
       "url": "https://finance.yahoo.com/quote/CT=F/",
       "history": [
         {
-          "date": "2025-12-05",
-          "close": 62.130001068115234,
-          "volume": 0.0
-        },
-        {
           "date": "2025-12-08",
           "close": 61.880001068115234,
           "volume": 19971.0
@@ -97240,11 +97160,6 @@
       "url": "https://finance.yahoo.com/quote/CC=F/",
       "history": [
         {
-          "date": "2025-12-05",
-          "close": 5643.0,
-          "volume": 0.0
-        },
-        {
           "date": "2025-12-08",
           "close": 5648.0,
           "volume": 1.0
@@ -98516,11 +98431,6 @@
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/LE=F/",
       "history": [
-        {
-          "date": "2025-12-05",
-          "close": 227.14999389648438,
-          "volume": 19395.0
-        },
         {
           "date": "2025-12-08",
           "close": 227.3249969482422,
@@ -106814,100 +106724,100 @@
   "gdelt_news": [
     {
       "theme": "AI",
-      "title": "黄金交易提醒 ： 金价反弹至两周高位 ， 但美联储加息阴云仍未散 ， 非农重磅来袭 ！_ 期市动态 _ 期货 _ 中金在线",
-      "source": "futures.cnfol.com",
-      "published_at": "20261204T02300",
-      "url": "http://futures.cnfol.com/qishidongtai/20261204/32439237.shtml",
+      "title": "أخبار الاقتصاد اليوم : البنك المركزي يرفع توقعات نمو الاقتصاد المصري إلى 5 %.. ارتفاع سعر الذهب بالصاغة .. و4 عوامل تدفع الفيدرالي لزيادة الفائدة",
+      "source": "vetogate.com",
+      "published_at": "20261205T21300",
+      "url": "https://www.vetogate.com/5785183",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
+      "summary_zh": "该报道聚焦“أخبار الاقتصاد اليوم : البنك المركزي يرفع توقعات نمو الاقتصاد المصري إلى”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "半导体",
-      "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
-      "source": "arabtimesonline.com",
-      "published_at": "20261204T11000",
-      "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+      "title": " ( 주간증시전망 ) 코스피 반등 재도전 … 연준에 달린 연말 랠리",
+      "source": "newstomato.com",
+      "published_at": "20261205T21300",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323104",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
+      "summary_zh": "该报道聚焦“( 주간증시전망 ) 코스피 반등 재도전 … 연준에 달린 연말 랠리”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "能源",
-      "title": "IMF论央行黄金储备 ， 指出存在四大认知误区 _ 金市直播 _ 黄金网 _ 中金在线",
-      "source": "gold.cnfol.com",
-      "published_at": "20261204T06150",
-      "url": "http://gold.cnfol.com/jinshizhibo/20261204/32439459.shtml",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "source": "standard.net.au",
+      "published_at": "20261206T04150",
+      "url": "https://www.standard.net.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
+      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "贵金属",
-      "title": "RBI સતત બીજી બેઠકમાં વ્યાજ દર વધારી શકે છે : સવારે નિર્ણય આવશે ; રેપો રેટ 5 . 75 % સુધી પહોંચવાનો અંદાજ , મોંઘવારી મુખ્ય કારણ - RBI Repo Rate Decision Today ; Interest Rates Likely To Increase",
-      "source": "divyabhaskar.co.in",
-      "published_at": "20261204T04300",
-      "url": "https://www.divyabhaskar.co.in/business/news/rbi-repo-rate-hike-monetary-policy-decision-inflation-india-139881331.html",
+      "title": "ما هي أقوى عملة في العالم في عام 2026 ؟ ",
+      "source": "addustour.com",
+      "published_at": "20261205T12300",
+      "url": "https://www.addustour.com/articles/1608589-%D9%85%D8%A7-%D9%87%D9%8A-%D8%A3%D9%82%D9%88%D9%89-%D8%B9%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-2026%D8%9F",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
+      "summary_zh": "该报道聚焦“ما هي أقوى عملة في العالم في عام 2026 ؟”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "央行",
-      "title": "RBI लगातार दूसरी बैठक में बढ़ा सकता है ब्याज दर : सुबह 10 बजे आएगा फैसला ; रेपो रेट 5 . 75 % पहुंचने का अनुमान , महंगाई अहम वजह - RBI Monetary Policy Decision | Repo Rate Hike Likely",
-      "source": "bhaskar.com",
-      "published_at": "20261204T02300",
-      "url": "https://www.bhaskar.com/g/business/news/rbi-monetary-policy-decision-repo-rate-hike-sanjay-malhotra-139879633.html",
+      "title": "En qué invertir en 2027 según el Gurú de la City",
+      "source": "iprofesional.com",
+      "published_at": "20261205T12300",
+      "url": "https://www.iprofesional.com/finanzas/471153-mercado-alerta-brusca-volatilidad-bolsillo-riesgo-diciembre-2026",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "该报道聚焦“En qué invertir en 2027 según el Gurú de la City”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "ETF",
+      "title": "Giá Vàng SJC Vọt Lên 138 Triệu / Lượng : Bẫy Tăng Giá Hay Cơ Hội ? ",
+      "source": "motthegioi.vn",
+      "published_at": "20261205T12300",
+      "url": "https://motthegioi.vn/gia-vang-sjc-vot-138-trieu/",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "该报道聚焦“Giá Vàng SJC Vọt Lên 138 Triệu / Lượng : Bẫy Tăng Giá Hay Cơ Hội ?”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "通胀",
+      "title": " [ 주간증시전망 ] 6거래일 상승 뒤 폭락해 5200선 … 美 FOMC에  촉각  ",
+      "source": "biz.chosun.com",
+      "published_at": "20261205T21300",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/06/3IARNPMMDZBQPBH3WKLRV3MT3A/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "ETF",
-      "title": "机构 ： 下调金价明年均价预测 ， 明年末有望5000美元 _ 金市直播 _ 黄金网 _ 中金在线",
-      "source": "gold.cnfol.com",
-      "published_at": "20261204T06150",
-      "url": "http://gold.cnfol.com/jinshizhibo/20261204/32439460.shtml",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "通胀",
-      "title": " [ 글로벌 마켓 리포트 12월 4일 ] ",
-      "source": "newspim.com",
-      "published_at": "20261204T01300",
-      "url": "https://www.newspim.com/news/view/20261204000132",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“[ 글로벌 마켓 리포트 12월 4일 ]”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
       "theme": "商品",
-      "title": " # 盧比 新聞 | 鉅亨網",
-      "source": "news.cnyes.com",
-      "published_at": "20261204T06300",
-      "url": "https://news.cnyes.com/tag/%E7%9B%A7%E6%AF%94",
+      "title": "美 연준 추가 긴축 전망 … 내년 3월까지 3차례 인상 관측도",
+      "source": "sf.koreatimes.com",
+      "published_at": "20261205T21300",
+      "url": "https://sf.koreatimes.com/article/11634105",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“# 盧比 新聞 | 鉅亨網”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "该报道聚焦“美 연준 추가 긴축 전망 … 내년 3월까지 3차례 인상 관측도”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "汇率",
-      "title": "光大证券国际 ： 明年上半年恒指最高目标26000点 AI股热度或有所下降 _ 市场分析 _ 港股 _ 中金在线",
-      "source": "hkstock.cnfol.com",
-      "published_at": "20261204T02300",
-      "url": "http://hkstock.cnfol.com/shichangfenxi/20261204/32439243.shtml",
+      "title": "Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská ekonomika začína narážať na svoje limity - Ekonomika - Správy",
+      "source": "pravda.sk",
+      "published_at": "20261205T21300",
+      "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2091637-oligarchovia-bohatli-aj-pocas-vojny-teraz-sa-karta-obracia-ruska-ekonomika-zacina-narazat-na-svoje-limity",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
+      "summary_zh": "该报道聚焦“Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská eko”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "宏观",
-      "title": "RBI Repo Rate Hike 2026 : RBI Raises Interest Rate by 50 Basis Points to 6 %; Check Key Details and How It Will Affect You",
-      "source": "jagranjosh.com",
-      "published_at": "20261204T06300",
-      "url": "https://www.jagranjosh.com/general-knowledge/rbi-repo-rate-hike-2026-rbi-raises-interest-rate-by-50-basis-points-to-6-check-key-details-and-how-it-will-affect-you-1820014444-1",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "source": "hardenexpress.com.au",
+      "published_at": "20261206T04150",
+      "url": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
       "summary_method": "本地资产配置规则"
@@ -107022,7 +106932,7 @@
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "OpenAI",
@@ -107034,7 +106944,7 @@
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "OpenAI",
@@ -107046,7 +106956,7 @@
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "Anthropic",
@@ -107058,7 +106968,7 @@
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "Anthropic",
@@ -107070,7 +106980,7 @@
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "Anthropic",
@@ -107082,7 +106992,7 @@
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "Anthropic",
@@ -107094,7 +107004,7 @@
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:30Z"
+      "verified_at": "2026-12-06T13:46:55Z"
     },
     {
       "provider": "Google",
@@ -107118,7 +107028,7 @@
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:31Z"
+      "verified_at": "2026-12-06T13:46:56Z"
     },
     {
       "provider": "Google",
@@ -107130,7 +107040,7 @@
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:31Z"
+      "verified_at": "2026-12-06T13:46:56Z"
     },
     {
       "provider": "xAI",
@@ -107142,7 +107052,7 @@
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-06T01:52:32Z"
+      "verified_at": "2026-12-06T13:46:57Z"
     },
     {
       "provider": "xAI",
@@ -107244,7 +107154,7 @@
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "上游",
@@ -107260,7 +107170,7 @@
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "中游",
@@ -107276,7 +107186,7 @@
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "中游",
@@ -107292,7 +107202,7 @@
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "中游",
@@ -107308,7 +107218,7 @@
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "下游",
@@ -107324,7 +107234,7 @@
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "下游",
@@ -107340,7 +107250,7 @@
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     },
     {
       "segment": "材料",
@@ -107356,7 +107266,7 @@
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-06T01:52:29Z"
+      "as_of": "2026-12-06T13:46:54Z"
     }
   ],
   "event_calendar": [
@@ -107646,8 +107556,8 @@
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-06T01:52:34Z",
-  "generated_at": "2026-12-06T01:52:34Z",
+  "pricing_generated_at": "2026-12-06T13:46:59Z",
+  "generated_at": "2026-12-06T13:46:59Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -107656,138 +107566,138 @@
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-06T01:48:20Z",
-      "latency_ms": 11811
+      "updated_at": "2026-12-06T13:45:57Z",
+      "latency_ms": 12261
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-06T01:48:21Z",
-      "latency_ms": 285
+      "updated_at": "2026-12-06T13:45:57Z",
+      "latency_ms": 286
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-06T01:48:23Z",
-      "latency_ms": 1945
+      "updated_at": "2026-12-06T13:45:58Z",
+      "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-06T01:48:32Z",
-      "latency_ms": 9005
+      "updated_at": "2026-12-06T13:46:07Z",
+      "latency_ms": 8625
     },
     {
       "key": "eia_energy",
       "status": "online",
-      "updated_at": "2026-12-06T01:48:33Z",
-      "latency_ms": 288
+      "updated_at": "2026-12-06T13:46:07Z",
+      "latency_ms": 239
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:11Z",
-      "latency_ms": 158311,
+      "updated_at": "2026-12-06T13:46:07Z",
+      "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 13/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:12Z",
-      "latency_ms": 400
+      "updated_at": "2026-12-06T13:46:08Z",
+      "latency_ms": 442
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:23Z",
-      "latency_ms": 11262
+      "updated_at": "2026-12-06T13:46:19Z",
+      "latency_ms": 10681
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:24Z",
-      "latency_ms": 71
+      "updated_at": "2026-12-06T13:46:19Z",
+      "latency_ms": 78
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:40Z",
-      "latency_ms": 15836,
+      "updated_at": "2026-12-06T13:46:35Z",
+      "latency_ms": 15792,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "cached",
-      "updated_at": "2026-12-05T17:21:09Z",
+      "updated_at": "2026-12-06T01:52:34Z",
       "message": "HTTPError"
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:41Z",
-      "latency_ms": 293
+      "updated_at": "2026-12-06T13:46:36Z",
+      "latency_ms": 269
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-06T01:51:42Z",
-      "latency_ms": 835
+      "updated_at": "2026-12-06T13:46:37Z",
+      "latency_ms": 803
     },
     {
       "key": "gdelt_news",
-      "status": "cached",
-      "updated_at": "2026-12-05T17:21:09Z",
-      "message": "ValueError"
+      "status": "online",
+      "updated_at": "2026-12-06T13:46:54Z",
+      "latency_ms": 15947
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-05T17:21:09Z",
+      "updated_at": "2026-12-06T01:52:34Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-06T01:52:30Z",
+      "updated_at": "2026-12-06T13:46:54Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-06T01:52:30Z",
+      "updated_at": "2026-12-06T13:46:55Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-06T01:52:30Z",
-      "latency_ms": 290,
+      "updated_at": "2026-12-06T13:46:55Z",
+      "latency_ms": 373,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-06T01:52:31Z",
-      "latency_ms": 527,
+      "updated_at": "2026-12-06T13:46:56Z",
+      "latency_ms": 709,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-06T01:52:32Z",
-      "latency_ms": 345,
+      "updated_at": "2026-12-06T13:46:57Z",
+      "latency_ms": 306,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-06T01:52:32Z",
+      "updated_at": "2026-12-06T13:46:57Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-06T01:52:33Z",
+      "updated_at": "2026-12-06T13:46:59Z",
       "message": "ValueError"
     }
   ]
