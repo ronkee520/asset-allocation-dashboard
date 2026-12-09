@@ -3,14 +3,14 @@
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF",
-      "price": 720.27,
-      "change_pct": -0.12064,
-      "volume": 7523912.0,
+      "price": 724.36,
+      "change_pct": 0.44652,
+      "volume": 33194367.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 752.8896,
       "price_avg_200": 734.8083,
-      "market_cap": 765453883285.0,
+      "market_cap": 769800456629.0,
       "exchange": "AMEX",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/SPY"
@@ -18,14 +18,14 @@
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 351.2658,
-      "change_pct": 0.51674,
-      "volume": 7101542.0,
+      "price": 354.05,
+      "change_pct": 1.31346,
+      "volume": 37178375.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 344.865,
       "price_avg_200": 307.45444,
-      "market_cap": 5104664858760.0,
+      "market_cap": 5145125410000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AAPL"
@@ -33,14 +33,14 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 130.6,
-      "change_pct": -0.20631,
-      "volume": 70861240.0,
+      "price": 129.86,
+      "change_pct": -0.77176,
+      "volume": 229869305.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 192.8276,
       "price_avg_200": 201.48015,
-      "market_cap": 3147460000000.0,
+      "market_cap": 3129626000000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA"
@@ -48,14 +48,14 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 467.29,
-      "change_pct": 1.90156,
-      "volume": 6865454.0,
+      "price": 476.88,
+      "change_pct": 3.99285,
+      "volume": 26398709.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 515.5892,
       "price_avg_200": 447.42545,
-      "market_cap": 3470184325100.0,
+      "market_cap": 3541401487200.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/MSFT"
@@ -63,14 +63,14 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 284.39,
-      "change_pct": -1.16768,
-      "volume": 6046964.0,
+      "price": 284.55,
+      "change_pct": -1.11208,
+      "volume": 29857520.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 310.2302,
       "price_avg_200": 335.7045,
-      "market_cap": 3456051281730.0,
+      "market_cap": 3457995682746.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL"
@@ -78,14 +78,14 @@
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 257.13,
-      "change_pct": 0.73259,
-      "volume": 8766236.38465,
+      "price": 259.43,
+      "change_pct": 1.63363,
+      "volume": 30869670.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 255.9102,
       "price_avg_200": 247.69604,
-      "market_cap": 2780372403000.0,
+      "market_cap": 2805242533000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMZN"
@@ -93,14 +93,14 @@
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 656.725,
-      "change_pct": 0.94144,
-      "volume": 6974402.80338,
+      "price": 660.62,
+      "change_pct": 1.54012,
+      "volume": 16800672.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 659.6418,
       "price_avg_200": 627.1279,
-      "market_cap": 1678747536876.0,
+      "market_cap": 1688704096557.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/META"
@@ -108,14 +108,14 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 340.39999,
-      "change_pct": -0.11737,
-      "volume": 3129409.0,
+      "price": 337.64,
+      "change_pct": -0.92723,
+      "volume": 13370053.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 406.913,
       "price_avg_200": 403.3938,
-      "market_cap": 1765477760344.0,
+      "market_cap": 1751163107200.0,
       "exchange": "NYSE",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/TSM"
@@ -123,14 +123,14 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 417.5,
-      "change_pct": -2.61028,
-      "volume": 6589618.0,
+      "price": 418.96,
+      "change_pct": -2.26971,
+      "volume": 19587355.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 526.8572,
       "price_avg_200": 441.5122,
-      "market_cap": 684737575000.0,
+      "market_cap": 687132106400.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMD"
@@ -138,14 +138,14 @@
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
-      "price": 306.72,
-      "change_pct": -2.56052,
-      "volume": 1930617.0,
+      "price": 311.53,
+      "change_pct": -1.03247,
+      "volume": 9950913.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 332.0864,
       "price_avg_200": 325.6197,
-      "market_cap": 814528699200.0,
+      "market_cap": 827302183300.0,
       "exchange": "NYSE",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/JPM"
@@ -155,9 +155,9 @@
     {
       "symbol": "AMAT",
       "name": "AMAT",
-      "price": 315.168212890625,
-      "change_pct": 0.9960313261387022,
-      "volume": 1268008.0,
+      "price": 316.3800048828125,
+      "change_pct": 1.384351521507532,
+      "volume": 5025200.0,
       "avg_volume": 8417960.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -166,39 +166,39 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 417.5,
-      "change_pct": -2.61028,
-      "volume": 6589618.0,
-      "avg_volume": 41960570.0,
-      "pe": 91.994,
+      "price": 418.96,
+      "change_pct": -2.26971,
+      "volume": 19587355.0,
+      "avg_volume": 41965490.0,
+      "pe": 89.906,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMD",
       "price_avg_50": 526.8572,
       "price_avg_200": 441.5122,
-      "market_cap": 684737575000.0,
+      "market_cap": 687132106400.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 257.13,
-      "change_pct": 0.73259,
-      "volume": 8766236.38465,
-      "avg_volume": 44427390.0,
-      "pe": 20.356,
+      "price": 259.43,
+      "change_pct": 1.63363,
+      "volume": 30869670.0,
+      "avg_volume": 44429085.0,
+      "pe": 20.688,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMZN",
       "price_avg_50": 255.9102,
       "price_avg_200": 247.69604,
-      "market_cap": 2780372403000.0,
+      "market_cap": 2805242533000.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ASML",
       "name": "ASML",
-      "price": 1331.989990234375,
-      "change_pct": -0.11847567944104354,
-      "volume": 410031.0,
+      "price": 1329.5699462890625,
+      "change_pct": -0.2999467715308679,
+      "volume": 1354800.0,
       "avg_volume": 1829405.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -207,10 +207,10 @@
     {
       "symbol": "AVGO",
       "name": "AVGO",
-      "price": 308.25,
-      "change_pct": -0.6350335932406859,
-      "volume": 3278692.0,
-      "avg_volume": 30529485.0,
+      "price": 312.0400085449219,
+      "change_pct": 0.5866827790139473,
+      "volume": 24071900.0,
+      "avg_volume": 30532555.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/AVGO/"
@@ -218,9 +218,9 @@
     {
       "symbol": "BOTZ",
       "name": "BOTZ",
-      "price": 29.95601463317871,
-      "change_pct": 0.6248376639393927,
-      "volume": 477580.0,
+      "price": 29.770000457763672,
+      "change_pct": -2.040141310749588,
+      "volume": 926118.0,
       "avg_volume": 1212570.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -229,9 +229,9 @@
     {
       "symbol": "CEG",
       "name": "CEG",
-      "price": 237.73500061035156,
-      "change_pct": -2.259176587472733,
-      "volume": 530226.0,
+      "price": 243.22999572753906,
+      "change_pct": -1.9431595504608823,
+      "volume": 2803106.0,
       "avg_volume": 3650790.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -240,9 +240,9 @@
     {
       "symbol": "CRM",
       "name": "CRM",
-      "price": 182.625,
-      "change_pct": 1.34009943741209,
-      "volume": 1175313.0,
+      "price": 183.3800048828125,
+      "change_pct": 1.7590577941537733,
+      "volume": 5615200.0,
       "avg_volume": 8798520.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -251,9 +251,9 @@
     {
       "symbol": "ETN",
       "name": "ETN",
-      "price": 320.8500061035156,
-      "change_pct": -2.242462308637505,
-      "volume": 481264.0,
+      "price": 329.0199890136719,
+      "change_pct": 0.2467924742335592,
+      "volume": 2909300.0,
       "avg_volume": 2864425.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -262,9 +262,9 @@
     {
       "symbol": "FCX",
       "name": "FCX",
-      "price": 51.98500061035156,
-      "change_pct": -1.0563385906066092,
-      "volume": 1649768.0,
+      "price": 52.810001373291016,
+      "change_pct": 0.5138950381782026,
+      "volume": 9241400.0,
       "avg_volume": 16434975.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -273,24 +273,24 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 284.39,
-      "change_pct": -1.16768,
-      "volume": 6046964.0,
-      "avg_volume": 36609980.0,
-      "pe": 14.84,
+      "price": 284.55,
+      "change_pct": -1.11208,
+      "volume": 29857520.0,
+      "avg_volume": 36612960.0,
+      "pe": 14.675,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL",
       "price_avg_50": 310.2302,
       "price_avg_200": 335.7045,
-      "market_cap": 3456051281730.0,
+      "market_cap": 3457995682746.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ISRG",
       "name": "ISRG",
-      "price": 419.8500061035156,
-      "change_pct": 0.1240120067493411,
-      "volume": 215867.0,
+      "price": 423.1700134277344,
+      "change_pct": 0.9157529817646282,
+      "volume": 1287100.0,
       "avg_volume": 2063265.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -299,9 +299,9 @@
     {
       "symbol": "LRCX",
       "name": "LRCX",
-      "price": 187.00999450683594,
-      "change_pct": -1.7907802199871536,
-      "volume": 1799409.0,
+      "price": 188.97000122070312,
+      "change_pct": -0.7614730396939273,
+      "volume": 8864800.0,
       "avg_volume": 13065585.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -310,9 +310,9 @@
     {
       "symbol": "MOD",
       "name": "MOD",
-      "price": 194.9550018310547,
-      "change_pct": 3.1180600595501096,
-      "volume": 754412.0,
+      "price": 204.57000732421875,
+      "change_pct": 8.203750114202823,
+      "volume": 5855000.0,
       "avg_volume": 2694680.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -321,9 +321,9 @@
     {
       "symbol": "MP",
       "name": "MP",
-      "price": 35.9900016784668,
-      "change_pct": -4.077821856690001,
-      "volume": 1390083.0,
+      "price": 37.52000045776367,
+      "change_pct": -5.395863333035478,
+      "volume": 4819172.0,
       "avg_volume": 6731865.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -332,25 +332,25 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 467.29,
-      "change_pct": 1.90156,
-      "volume": 6865454.0,
-      "avg_volume": 27194295.0,
-      "pe": 23.884,
+      "price": 476.88,
+      "change_pct": 3.99285,
+      "volume": 26398709.0,
+      "avg_volume": 27195695.0,
+      "pe": 24.838,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/MSFT",
       "price_avg_50": 515.5892,
       "price_avg_200": 447.42545,
-      "market_cap": 3470184325100.0,
+      "market_cap": 3541401487200.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "MU",
       "name": "MU",
-      "price": 663.5999755859375,
-      "change_pct": -2.1412168400580467,
-      "volume": 7970722.0,
-      "avg_volume": 35929635.0,
+      "price": 665.1500244140625,
+      "change_pct": -1.9126365239950815,
+      "volume": 25006500.0,
+      "avg_volume": 35947480.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MU/"
@@ -358,10 +358,10 @@
     {
       "symbol": "NOW",
       "name": "NOW",
-      "price": 85.5,
-      "change_pct": 2.4074765692414957,
-      "volume": 3783315.0,
-      "avg_volume": 16592520.0,
+      "price": 83.48999786376953,
+      "change_pct": -1.1484741075274862,
+      "volume": 14730529.0,
+      "avg_volume": 16593440.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/NOW/"
@@ -369,25 +369,25 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 130.6,
-      "change_pct": -0.20631,
-      "volume": 70861240.0,
-      "avg_volume": 388770120.0,
-      "pe": 13.997,
+      "price": 129.86,
+      "change_pct": -0.77176,
+      "volume": 229869305.0,
+      "avg_volume": 388844155.0,
+      "pe": 13.889,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA",
       "price_avg_50": 192.8276,
       "price_avg_200": 201.48015,
-      "market_cap": 3147460000000.0,
+      "market_cap": 3129626000000.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ORCL",
       "name": "ORCL",
-      "price": 94.2699966430664,
-      "change_pct": -0.5590784721832165,
-      "volume": 9007339.0,
-      "avg_volume": 29857380.0,
+      "price": 97.18000030517578,
+      "change_pct": 2.5105455451500003,
+      "volume": 32808200.0,
+      "avg_volume": 29862260.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ORCL/"
@@ -395,20 +395,20 @@
     {
       "symbol": "PLTR",
       "name": "PLTR",
-      "price": 183.57000732421875,
-      "change_pct": 3.384776891338781,
-      "volume": 5431534.0,
-      "avg_volume": 20237175.0,
-      "pe": 116.052,
+      "price": 177.55999755859375,
+      "change_pct": -0.20233847462707288,
+      "volume": 16616330.0,
+      "avg_volume": 20242810.0,
+      "pe": 120.536,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PLTR/"
     },
     {
       "symbol": "PWR",
       "name": "PWR",
-      "price": 621.9365234375,
-      "change_pct": -0.12100387045753669,
-      "volume": 156993.0,
+      "price": 621.0499877929688,
+      "change_pct": -0.2633757796026037,
+      "volume": 1174500.0,
       "avg_volume": 1472340.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -417,9 +417,9 @@
     {
       "symbol": "SCCO",
       "name": "SCCO",
-      "price": 147.36990356445312,
-      "change_pct": -0.8878195273911094,
-      "volume": 228161.0,
+      "price": 148.4199981689453,
+      "change_pct": -0.18158872017460803,
+      "volume": 1547400.0,
       "avg_volume": 1582740.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -428,25 +428,25 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 340.39999,
-      "change_pct": -0.11737,
-      "volume": 3129409.0,
-      "avg_volume": 17213450.0,
-      "pe": 21.779,
+      "price": 337.64,
+      "change_pct": -0.92723,
+      "volume": 13370053.0,
+      "avg_volume": 17215430.0,
+      "pe": 21.474,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/TSM",
       "price_avg_50": 406.913,
       "price_avg_200": 403.3938,
-      "market_cap": 1765477760344.0,
+      "market_cap": 1751163107200.0,
       "exchange": "NYSE"
     },
     {
       "symbol": "VRT",
       "name": "VRT",
-      "price": 170.42999267578125,
-      "change_pct": -2.4832702927178207,
-      "volume": 1078853.0,
-      "avg_volume": 6585475.0,
+      "price": 174.77000427246094,
+      "change_pct": -8.755345933744474,
+      "volume": 4990932.0,
+      "avg_volume": 6586460.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VRT/"
@@ -455,57 +455,57 @@
   "ai_valuations": [
     {
       "symbol": "AMD",
-      "pe": 91.994,
-      "as_of": "2026-12-08",
+      "pe": 89.906,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "AMZN",
-      "pe": 20.356,
-      "as_of": "2026-12-08",
+      "pe": 20.688,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "GOOGL",
-      "pe": 14.84,
-      "as_of": "2026-12-08",
+      "pe": 14.675,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "MSFT",
-      "pe": 23.884,
-      "as_of": "2026-12-08",
+      "pe": 24.838,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "NVDA",
-      "pe": 13.997,
-      "as_of": "2026-12-08",
+      "pe": 13.889,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "PLTR",
-      "pe": 116.052,
-      "as_of": "2026-12-08",
+      "pe": 120.536,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     },
     {
       "symbol": "TSM",
-      "pe": 21.779,
-      "as_of": "2026-12-08",
+      "pe": 21.474,
+      "as_of": "2026-12-09",
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-08T15:45:38Z",
+  "valuation_generated_at": "2026-12-09T02:02:15Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
       "name": "美国10年期国债收益率",
       "category": "利率",
       "value": 5.01,
-      "previous": 5.08,
-      "change": -0.07000000000000028,
-      "date": "2026-12-04",
+      "previous": 5.01,
+      "change": 0.0,
+      "date": "2026-12-07",
       "driver": "久期资产折现率、成长股估值、黄金机会成本",
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -515,9 +515,9 @@
       "name": "美国2年期国债收益率",
       "category": "利率",
       "value": 4.79,
-      "previous": 4.86,
-      "change": -0.07000000000000028,
-      "date": "2026-12-04",
+      "previous": 4.79,
+      "change": 0.0,
+      "date": "2026-12-07",
       "driver": "政策利率预期、收益率曲线",
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DGS2"
@@ -526,10 +526,10 @@
       "series_id": "DFII10",
       "name": "美国10年期实际利率",
       "category": "利率",
-      "value": 2.9,
-      "previous": 2.95,
-      "change": -0.050000000000000266,
-      "date": "2026-12-04",
+      "value": 2.89,
+      "previous": 2.9,
+      "change": -0.009999999999999787,
+      "date": "2026-12-07",
       "driver": "黄金机会成本与长久期成长资产折现率",
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFII10"
@@ -538,10 +538,10 @@
       "series_id": "T10Y2Y",
       "name": "美国10Y-2Y利差",
       "category": "利率",
-      "value": 0.22,
+      "value": 0.18,
       "previous": 0.22,
-      "change": 0.0,
-      "date": "2026-12-07",
+      "change": -0.04000000000000001,
+      "date": "2026-12-08",
       "driver": "衰退预期、曲线修复、银行股压力",
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/T10Y2Y"
@@ -586,10 +586,10 @@
       "series_id": "BAMLH0A0HYM2",
       "name": "美国高收益债利差",
       "category": "信用",
-      "value": 3.55,
-      "previous": 3.48,
-      "change": 0.06999999999999984,
-      "date": "2026-12-04",
+      "value": 3.63,
+      "previous": 3.55,
+      "change": 0.08000000000000007,
+      "date": "2026-12-07",
       "driver": "信用风险偏好、权益下行保护",
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -671,27 +671,27 @@
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.67691,
-      "change_pct": 0.13557553,
-      "previous_close": 6.66787,
+      "price": 6.67771,
+      "change_pct": 0.030259044,
+      "previous_close": 6.67569,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.08528,
-      "change_pct": -0.18027298,
-      "previous_close": 1.08724,
+      "price": 1.08678,
+      "change_pct": 0.019326873,
+      "previous_close": 1.08657,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 160.80606,
-      "change_pct": 0.2985078,
-      "previous_close": 160.32747,
+      "price": 160.89185,
+      "change_pct": 0.067114912,
+      "previous_close": 160.78394,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     }
@@ -702,10 +702,6 @@
       "label": "全球股票",
       "name": "MSCI全球股票 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 94.38131
-        },
         {
           "date": "2021-12-01",
           "close": 93.33548
@@ -5741,11 +5737,15 @@
         {
           "date": "2026-12-07",
           "close": 149.98
+        },
+        {
+          "date": "2026-12-08",
+          "close": 150.69
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -5756,8 +5756,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -5775,10 +5775,6 @@
       "label": "美股",
       "name": "S&P 500 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 426.18077
-        },
         {
           "date": "2021-12-01",
           "close": 421.4471
@@ -10814,11 +10810,15 @@
         {
           "date": "2026-12-07",
           "close": 721.14001
+        },
+        {
+          "date": "2026-12-08",
+          "close": 724.35999
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "FMP复权日线",
@@ -10829,13 +10829,13 @@
         {
           "source": "FMP复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0011,
           "latest_deviation_pct": 0.0,
           "mean_return_deviation_bp": 0.0,
-          "max_return_deviation_bp": 0.11,
+          "max_return_deviation_bp": 0.07,
           "status": "pass"
         }
       ],
@@ -10848,10 +10848,6 @@
       "label": "A股",
       "name": "沪深300 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 35.60649
-        },
         {
           "date": "2021-12-01",
           "close": 35.36591
@@ -15887,11 +15883,15 @@
         {
           "date": "2026-12-07",
           "close": 30.040001
+        },
+        {
+          "date": "2026-12-08",
+          "close": 30.14
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -15921,10 +15921,6 @@
       "label": "港股",
       "name": "MSCI香港市场 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 19.31532
-        },
         {
           "date": "2021-12-01",
           "close": 19.24068
@@ -20960,11 +20956,15 @@
         {
           "date": "2026-12-07",
           "close": 22.56
+        },
+        {
+          "date": "2026-12-08",
+          "close": 22.67
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -20975,8 +20975,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -20994,10 +20994,6 @@
       "label": "黄金",
       "name": "黄金 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 165.5
-        },
         {
           "date": "2021-12-01",
           "close": 166.16
@@ -26033,11 +26029,15 @@
         {
           "date": "2026-12-07",
           "close": 346.38
+        },
+        {
+          "date": "2026-12-08",
+          "close": 344.60999
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -26048,8 +26048,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -26067,10 +26067,6 @@
       "label": "美元",
       "name": "美元期货篮子 ETF（非现金）",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 22.30397
-        },
         {
           "date": "2021-12-01",
           "close": 22.36472
@@ -31106,11 +31102,15 @@
         {
           "date": "2026-12-07",
           "close": 29.93
+        },
+        {
+          "date": "2026-12-08",
+          "close": 29.95
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -31121,8 +31121,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -31140,10 +31140,6 @@
       "label": "美债",
       "name": "20年期美债 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 125.9335
-        },
         {
           "date": "2021-12-01",
           "close": 126.71031
@@ -36179,11 +36175,15 @@
         {
           "date": "2026-12-07",
           "close": 80.63
+        },
+        {
+          "date": "2026-12-08",
+          "close": 80.38
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -36194,9 +36194,9 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
-          "mean_deviation_pct": 0.363,
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
+          "mean_deviation_pct": 0.3564,
           "max_deviation_pct": 0.3975,
           "latest_deviation_pct": 0.0,
           "mean_return_deviation_bp": 0.67,
@@ -36213,10 +36213,6 @@
       "label": "综合债",
       "name": "美国综合债券 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 97.14978
-        },
         {
           "date": "2021-12-01",
           "close": 97.16805
@@ -41252,11 +41248,15 @@
         {
           "date": "2026-12-07",
           "close": 95.62
+        },
+        {
+          "date": "2026-12-08",
+          "close": 95.56
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -41267,8 +41267,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.001,
           "max_deviation_pct": 0.0025,
           "latest_deviation_pct": 0.0,
@@ -41286,10 +41286,6 @@
       "label": "中期美债",
       "name": "7-10年期美债 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 98.76728
-        },
         {
           "date": "2021-12-01",
           "close": 98.95304
@@ -46325,11 +46321,15 @@
         {
           "date": "2026-12-07",
           "close": 90.97
+        },
+        {
+          "date": "2026-12-08",
+          "close": 90.87
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -46340,9 +46340,9 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
-          "mean_deviation_pct": 0.3042,
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
+          "mean_deviation_pct": 0.2987,
           "max_deviation_pct": 0.3326,
           "latest_deviation_pct": 0.0,
           "mean_return_deviation_bp": 0.56,
@@ -46359,10 +46359,6 @@
       "label": "高收益债",
       "name": "美国高收益公司债 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 64.52985
-        },
         {
           "date": "2021-12-01",
           "close": 64.53785
@@ -51398,11 +51394,15 @@
         {
           "date": "2026-12-07",
           "close": 76.16
+        },
+        {
+          "date": "2026-12-08",
+          "close": 76.21
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -51413,9 +51413,9 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
-          "mean_deviation_pct": 0.002,
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
+          "mean_deviation_pct": 0.0019,
           "max_deviation_pct": 0.0047,
           "latest_deviation_pct": 0.0,
           "mean_return_deviation_bp": 0.01,
@@ -51432,10 +51432,6 @@
       "label": "综合商品",
       "name": "能源、金属与农产品商品篮子 ETF",
       "points": [
-        {
-          "date": "2021-12-02",
-          "close": 17.050355
-        },
         {
           "date": "2021-12-03",
           "close": 17.067861
@@ -56471,11 +56467,15 @@
         {
           "date": "2026-12-07",
           "close": 29.43
+        },
+        {
+          "date": "2026-12-08",
+          "close": 29.54
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -56486,8 +56486,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -56505,10 +56505,6 @@
       "label": "铜",
       "name": "铜期货 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 26.21
-        },
         {
           "date": "2021-12-01",
           "close": 25.68
@@ -61544,11 +61540,15 @@
         {
           "date": "2026-12-07",
           "close": 33.09
+        },
+        {
+          "date": "2026-12-08",
+          "close": 33.14
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -61559,8 +61559,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -61578,10 +61578,6 @@
       "label": "原油",
       "name": "原油 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 47.91
-        },
         {
           "date": "2021-12-01",
           "close": 47.040001
@@ -66617,11 +66613,15 @@
         {
           "date": "2026-12-07",
           "close": 135.47
+        },
+        {
+          "date": "2026-12-08",
+          "close": 137.17
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -66632,8 +66632,8 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
           "mean_deviation_pct": 0.0,
           "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
@@ -66651,10 +66651,6 @@
       "label": "AI",
       "name": "机器人与自动化主题 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 35.73703
-        },
         {
           "date": "2021-12-01",
           "close": 34.95713
@@ -71690,11 +71686,15 @@
         {
           "date": "2026-12-07",
           "close": 29.77
+        },
+        {
+          "date": "2026-12-08",
+          "close": 30.18
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -71724,10 +71724,6 @@
       "label": "半导体",
       "name": "美国半导体 ETF",
       "points": [
-        {
-          "date": "2021-11-30",
-          "close": 52.50195
-        },
         {
           "date": "2021-12-01",
           "close": 52.08232
@@ -76763,11 +76759,15 @@
         {
           "date": "2026-12-07",
           "close": 131.86
+        },
+        {
+          "date": "2026-12-08",
+          "close": 130.95
         }
       ],
       "source": "Twelve Data复权日线",
       "url": "https://twelvedata.com/docs",
-      "refresh_date": "2026-12-08",
+      "refresh_date": "2026-12-09",
       "source_count": 2,
       "source_chain": [
         "Twelve Data复权日线",
@@ -76778,18 +76778,18 @@
         {
           "source": "Yahoo Finance复权日线",
           "common_points": 60,
-          "start_date": "2026-09-14",
-          "end_date": "2026-12-07",
-          "mean_deviation_pct": 0.0022,
-          "max_deviation_pct": 0.1304,
+          "start_date": "2026-09-15",
+          "end_date": "2026-12-08",
+          "mean_deviation_pct": 0.0,
+          "max_deviation_pct": 0.0,
           "latest_deviation_pct": 0.0,
-          "mean_return_deviation_bp": 0.22,
-          "max_return_deviation_bp": 13.1,
+          "mean_return_deviation_bp": 0.0,
+          "max_return_deviation_bp": 0.0,
           "status": "pass"
         }
       ],
       "validation_window": 60,
-      "source_note": "Twelve Data复权日线为计算主序列；Yahoo Finance复权日线交叉验证，近60个共同交易日均值偏差0.00%、最大偏差0.13%，日收益均差0.22bp",
+      "source_note": "Twelve Data复权日线为计算主序列；Yahoo Finance复权日线交叉验证，近60个共同交易日均值偏差0.00%、最大偏差0.00%，日收益均差0.00bp",
       "data_status": "online"
     }
   ],
@@ -76800,9 +76800,9 @@
       "category": "贵金属",
       "market": "COMEX",
       "unit": "美元/盎司",
-      "price": 3796.39990234375,
-      "volume": 67613.0,
-      "as_of": "2026-12-08",
+      "price": 3770.699951171875,
+      "volume": 11319.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/GC=F/",
@@ -78063,16 +78063,16 @@
           "volume": 196098.0
         },
         {
-          "date": "2026-12-08",
-          "close": 3796.39990234375,
-          "volume": 67613.0
+          "date": "2026-12-09",
+          "close": 3770.699951171875,
+          "volume": 11319.0
         }
       ],
-      "change_1d": 0.30648524006484656,
-      "change_20d": -7.731196929304895,
-      "change_60d": -12.76453991280524,
-      "volatility_20d": 32.666827427475994,
-      "range_percentile": 15.585135884636717,
+      "change_1d": -0.37254537820606837,
+      "change_20d": -8.355815988045324,
+      "change_60d": -13.35508546184312,
+      "volatility_20d": 32.57129426210466,
+      "range_percentile": 14.159736485198279,
       "range_low": 3515.39990234375,
       "range_high": 5318.39990234375
     },
@@ -78082,9 +78082,9 @@
       "category": "贵金属",
       "market": "COMEX",
       "unit": "美元/盎司",
-      "price": 45.14500045776367,
-      "volume": 27881.0,
-      "as_of": "2026-12-08",
+      "price": 44.755001068115234,
+      "volume": 4731.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/SI=F/",
@@ -79345,16 +79345,16 @@
           "volume": 360.0
         },
         {
-          "date": "2026-12-08",
-          "close": 45.14500045776367,
-          "volume": 27881.0
+          "date": "2026-12-09",
+          "close": 44.755001068115234,
+          "volume": 4731.0
         }
       ],
-      "change_1d": 1.1448707259967161,
-      "change_20d": -14.114220444713709,
-      "change_60d": -28.920063434739863,
-      "volatility_20d": 58.77317998562566,
-      "range_percentile": 6.788135187763805,
+      "change_1d": 0.2710987147168886,
+      "change_20d": -14.856171962410091,
+      "change_60d": -29.53410998686331,
+      "volatility_20d": 58.50671811327993,
+      "range_percentile": 6.268330087729186,
       "range_low": 40.051998138427734,
       "range_high": 115.08000183105469
     },
@@ -79364,9 +79364,9 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 1328.4000244140625,
-      "volume": 10852.0,
-      "as_of": "2026-12-08",
+      "price": 1321.5,
+      "volume": 1219.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/PL=F/",
@@ -80627,16 +80627,16 @@
           "volume": 0.0
         },
         {
-          "date": "2026-12-08",
-          "close": 1328.4000244140625,
-          "volume": 10852.0
+          "date": "2026-12-09",
+          "close": 1321.5,
+          "volume": 1219.0
         }
       ],
-      "change_1d": -1.2341989283224941,
-      "change_20d": -14.911602231544219,
-      "change_60d": -25.19849055960498,
-      "volatility_20d": 39.94550061317322,
-      "range_percentile": 5.4003728486810685,
+      "change_1d": -1.747211895910783,
+      "change_20d": -15.353571526308995,
+      "change_60d": -25.5870273195129,
+      "volatility_20d": 40.05947304686252,
+      "range_percentile": 4.972065900394406,
       "range_low": 1241.4000244140625,
       "range_high": 2852.39990234375
     },
@@ -80646,9 +80646,9 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 935.0,
-      "volume": 3691.0,
-      "as_of": "2026-12-08",
+      "price": 929.5,
+      "volume": 347.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/PA=F/",
@@ -81909,16 +81909,16 @@
           "volume": 0.0
         },
         {
-          "date": "2026-12-08",
-          "close": 935.0,
-          "volume": 3691.0
+          "date": "2026-12-09",
+          "close": 929.5,
+          "volume": 347.0
         }
       ],
-      "change_1d": -0.5953620807239601,
-      "change_20d": -8.23437259826456,
-      "change_60d": -27.776918149807795,
-      "volatility_20d": 52.86627291580302,
-      "range_percentile": 7.76068345519546,
+      "change_1d": -1.1800952449549929,
+      "change_20d": -8.774170406510063,
+      "change_60d": -28.201759807750094,
+      "volatility_20d": 52.93573721940896,
+      "range_percentile": 7.349867776909654,
       "range_low": 831.0999755859375,
       "range_high": 2169.89990234375
     },
@@ -81928,9 +81928,9 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/磅",
-      "price": 5.57450008392334,
-      "volume": 21577.0,
-      "as_of": "2026-12-08",
+      "price": 5.572500228881836,
+      "volume": 2219.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/HG=F/",
@@ -83191,16 +83191,16 @@
           "volume": 836.0
         },
         {
-          "date": "2026-12-08",
-          "close": 5.57450008392334,
-          "volume": 21577.0
+          "date": "2026-12-09",
+          "close": 5.572500228881836,
+          "volume": 2219.0
         }
       ],
-      "change_1d": 1.9290587657999625,
-      "change_20d": -11.914351499183306,
-      "change_60d": -11.935226680704114,
-      "volatility_20d": 34.179380491100765,
-      "range_percentile": 21.369166181846694,
+      "change_1d": 1.892491658619111,
+      "change_20d": -11.945952275142846,
+      "change_60d": -11.96681996768053,
+      "volatility_20d": 34.14538574313538,
+      "range_percentile": 21.241216419670337,
       "range_low": 5.240499973297119,
       "range_high": 6.803500175476074
     },
@@ -83210,18 +83210,13 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/吨",
-      "price": 2788.0,
-      "volume": 231.0,
-      "as_of": "2026-12-08",
+      "price": 2794.0,
+      "volume": 13.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ALI=F/",
       "history": [
-        {
-          "date": "2025-12-08",
-          "close": 2837.25,
-          "volume": 206.0
-        },
         {
           "date": "2025-12-09",
           "close": 2796.25,
@@ -84470,19 +84465,24 @@
         {
           "date": "2026-12-07",
           "close": 2847.0,
-          "volume": 0.0
+          "volume": 1.0
         },
         {
           "date": "2026-12-08",
-          "close": 2788.0,
-          "volume": 231.0
+          "close": 2857.25,
+          "volume": 1.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 2794.0,
+          "volume": 13.0
         }
       ],
-      "change_1d": -2.0723568668774117,
-      "change_20d": -13.690890797925858,
-      "change_60d": -17.563571850975755,
-      "volatility_20d": 26.424894645136348,
-      "range_percentile": 1.7114914425427872,
+      "change_1d": -2.213666987487972,
+      "change_20d": -12.006928588300136,
+      "change_60d": -17.196414017929907,
+      "volatility_20d": 26.524009299111224,
+      "range_percentile": 2.1306322039818375,
       "range_low": 2763.5,
       "range_high": 4195.0
     },
@@ -84492,9 +84492,9 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/桶",
-      "price": 81.87000274658203,
-      "volume": 99702.0,
-      "as_of": "2026-12-08",
+      "price": 82.31999969482422,
+      "volume": 4866.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/CL=F/",
@@ -85755,16 +85755,16 @@
           "volume": 214328.0
         },
         {
-          "date": "2026-12-08",
-          "close": 81.87000274658203,
-          "volume": 99702.0
+          "date": "2026-12-09",
+          "close": 82.31999969482422,
+          "volume": 4866.0
         }
       ],
-      "change_1d": 0.343187181344895,
-      "change_20d": -5.734019361005471,
-      "change_60d": -19.25238855959529,
-      "volatility_20d": 35.13242838338877,
-      "range_percentile": 46.11651162844529,
+      "change_1d": 0.8947216444408435,
+      "change_20d": -5.215888150702375,
+      "change_60d": -18.808560814303743,
+      "volatility_20d": 35.30517501466148,
+      "range_percentile": 46.89667282057794,
       "range_low": 55.27000045776367,
       "range_high": 112.94999694824219
     },
@@ -85774,9 +85774,9 @@
       "category": "能源",
       "market": "ICE",
       "unit": "美元/桶",
-      "price": 90.06999969482422,
-      "volume": 13925.0,
-      "as_of": "2026-12-08",
+      "price": 90.8499984741211,
+      "volume": 573.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/BZ=F/",
@@ -87037,16 +87037,16 @@
           "volume": 21778.0
         },
         {
-          "date": "2026-12-08",
-          "close": 90.06999969482422,
-          "volume": 13925.0
+          "date": "2026-12-09",
+          "close": 90.8499984741211,
+          "volume": 573.0
         }
       ],
-      "change_1d": 0.20024508443428068,
-      "change_20d": -2.7006589696897065,
-      "change_60d": -14.77100734791259,
-      "volatility_20d": 30.209378040711464,
-      "range_percentile": 52.414607716510545,
+      "change_1d": 1.0679709544899607,
+      "change_20d": -1.8580546898276484,
+      "change_60d": -14.032931290906115,
+      "volatility_20d": 30.472822617518098,
+      "range_percentile": 53.72707410603022,
       "range_low": 58.91999816894531,
       "range_high": 118.3499984741211
     },
@@ -87056,9 +87056,9 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/MMBtu",
-      "price": 3.617000102996826,
-      "volume": 101138.0,
-      "as_of": "2026-12-08",
+      "price": 3.569000005722046,
+      "volume": 2064.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/NG=F/",
@@ -88319,16 +88319,16 @@
           "volume": 167317.0
         },
         {
-          "date": "2026-12-08",
-          "close": 3.617000102996826,
-          "volume": 101138.0
+          "date": "2026-12-09",
+          "close": 3.569000005722046,
+          "volume": 2064.0
         }
       ],
-      "change_1d": 4.026462610899428,
-      "change_20d": 12.399011059273457,
-      "change_60d": 24.896416344713757,
-      "volatility_20d": 58.94178875645654,
-      "range_percentile": 22.159207880475268,
+      "change_1d": 2.645959381071683,
+      "change_20d": 10.907398310917692,
+      "change_60d": 23.238954369843867,
+      "volatility_20d": 58.13482510266606,
+      "range_percentile": 21.186955562824068,
       "range_low": 2.5230000019073486,
       "range_high": 7.460000038146973
     },
@@ -88338,9 +88338,9 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/加仑",
-      "price": 3.404400110244751,
-      "volume": 20381.0,
-      "as_of": "2026-12-08",
+      "price": 3.4000000953674316,
+      "volume": 580.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/HO=F/",
@@ -89601,16 +89601,16 @@
           "volume": 52874.0
         },
         {
-          "date": "2026-12-08",
-          "close": 3.404400110244751,
-          "volume": 20381.0
+          "date": "2026-12-09",
+          "close": 3.4000000953674316,
+          "volume": 580.0
         }
       ],
-      "change_1d": 1.1438269145877866,
-      "change_20d": -19.22747920710264,
-      "change_60d": -31.383654236128333,
-      "volatility_20d": 35.57640405363477,
-      "range_percentile": 42.04598883234406,
+      "change_1d": 1.0131036362533985,
+      "change_20d": -19.331873603077966,
+      "change_60d": -31.472337390990113,
+      "volatility_20d": 35.47819955609531,
+      "range_percentile": 41.90871572998013,
       "range_low": 2.0566999912261963,
       "range_high": 5.26200008392334
     },
@@ -89620,9 +89620,9 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 455.25,
-      "volume": 63128.0,
-      "as_of": "2026-12-08",
+      "price": 452.25,
+      "volume": 8689.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZC=F/",
@@ -90883,16 +90883,16 @@
           "volume": 384.0
         },
         {
-          "date": "2026-12-08",
-          "close": 455.25,
-          "volume": 63128.0
+          "date": "2026-12-09",
+          "close": 452.25,
+          "volume": 8689.0
         }
       ],
-      "change_1d": 2.7072758037224975,
-      "change_20d": 3.642572566875346,
-      "change_60d": -11.083984375,
-      "volatility_20d": 20.151361094757483,
-      "range_percentile": 37.765957446808514,
+      "change_1d": 2.0304568527918843,
+      "change_20d": 2.959590210586227,
+      "change_60d": -11.669921875,
+      "volatility_20d": 19.198354903813083,
+      "range_percentile": 35.638297872340424,
       "range_low": 402.0,
       "range_high": 543.0
     },
@@ -90902,9 +90902,9 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 576.25,
-      "volume": 39120.0,
-      "as_of": "2026-12-08",
+      "price": 577.5,
+      "volume": 1584.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZW=F/",
@@ -92165,16 +92165,16 @@
           "volume": 14.0
         },
         {
-          "date": "2026-12-08",
-          "close": 576.25,
-          "volume": 39120.0
+          "date": "2026-12-09",
+          "close": 577.5,
+          "volume": 1584.0
         }
       ],
-      "change_1d": 4.251469923111717,
-      "change_20d": -1.998299319727892,
-      "change_60d": -18.493635077793492,
-      "volatility_20d": 27.013274799533093,
-      "range_percentile": 26.845637583892618,
+      "change_1d": 4.477611940298498,
+      "change_20d": -1.7857142857142905,
+      "change_60d": -18.31683168316832,
+      "volatility_20d": 27.478166593521554,
+      "range_percentile": 27.325023969319272,
       "range_low": 506.25,
       "range_high": 767.0
     },
@@ -92184,9 +92184,9 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 1259.0,
-      "volume": 56889.0,
-      "as_of": "2026-12-08",
+      "price": 1265.0,
+      "volume": 4163.0,
+      "as_of": "2026-12-09",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
       "url": "https://finance.yahoo.com/quote/ZS=F/",
@@ -93447,16 +93447,16 @@
           "volume": 102721.0
         },
         {
-          "date": "2026-12-08",
-          "close": 1259.0,
-          "volume": 56889.0
+          "date": "2026-12-09",
+          "close": 1265.0,
+          "volume": 4163.0
         }
       ],
-      "change_1d": 0.3387128910141479,
-      "change_20d": 6.491858743920487,
-      "change_60d": -2.0424042015172117,
-      "volatility_20d": 16.868103487935272,
-      "range_percentile": 77.35849056603774,
+      "change_1d": 0.8168957959753032,
+      "change_20d": 6.999365616409392,
+      "change_60d": -1.5755689554561414,
+      "volatility_20d": 16.955490412008782,
+      "range_percentile": 79.3273174733388,
       "range_low": 1023.25,
       "range_high": 1328.0
     },
@@ -93466,8 +93466,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 265.75,
-      "volume": 6791.0,
+      "price": 269.95001220703125,
+      "volume": 0.0,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -94730,15 +94730,15 @@
         },
         {
           "date": "2026-12-08",
-          "close": 265.75,
-          "volume": 6791.0
+          "close": 269.95001220703125,
+          "volume": 0.0
         }
       ],
-      "change_1d": -2.691324034877418,
-      "change_20d": -2.8691542135951598,
-      "change_60d": -13.535059468814437,
-      "volatility_20d": 30.831579771225826,
-      "range_percentile": 13.256754843918856,
+      "change_1d": -1.1534213936598703,
+      "change_20d": -1.3340620669077818,
+      "change_60d": -12.168535270465563,
+      "volatility_20d": 29.6564125840524,
+      "range_percentile": 15.8646478768352,
       "range_low": 244.39999389648438,
       "range_high": 405.45001220703125
     },
@@ -94748,8 +94748,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 17.530000686645508,
-      "volume": 35923.0,
+      "price": 17.600000381469727,
+      "volume": 0.0,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -96012,15 +96012,15 @@
         },
         {
           "date": "2026-12-08",
-          "close": 17.530000686645508,
-          "volume": 35923.0
+          "close": 17.600000381469727,
+          "volume": 0.0
         }
       ],
-      "change_1d": -0.5107840425721877,
-      "change_20d": -3.734203360872057,
-      "change_60d": -3.4691584034147405,
-      "volatility_20d": 31.686512131302493,
-      "range_percentile": 53.96420647515696,
+      "change_1d": -0.11350997055084022,
+      "change_20d": -3.3498008438839766,
+      "change_60d": -3.083697525593232,
+      "volatility_20d": 31.662503126400367,
+      "range_percentile": 54.8593433817126,
       "range_low": 13.3100004196167,
       "range_high": 21.1299991607666
     },
@@ -96030,8 +96030,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 88.70999908447266,
-      "volume": 8172.0,
+      "price": 88.47000122070312,
+      "volume": 22377.0,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -97294,15 +97294,15 @@
         },
         {
           "date": "2026-12-08",
-          "close": 88.70999908447266,
-          "volume": 8172.0
+          "close": 88.47000122070312,
+          "volume": 22377.0
         }
       ],
-      "change_1d": 1.1170588054714825,
-      "change_20d": 12.604722593351125,
-      "change_60d": 10.007440173493043,
-      "volatility_20d": 26.99263854317358,
-      "range_percentile": 90.2415199230188,
+      "change_1d": 0.8434946260731602,
+      "change_20d": 12.300079451070967,
+      "change_60d": 9.709823772716696,
+      "volatility_20d": 26.944390356563197,
+      "range_percentile": 89.45823696469574,
       "range_low": 61.060001373291016,
       "range_high": 91.69999694824219
     },
@@ -97312,8 +97312,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美元/吨",
-      "price": 5424.0,
-      "volume": 15002.0,
+      "price": 5415.0,
+      "volume": 0.0,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -98576,15 +98576,15 @@
         },
         {
           "date": "2026-12-08",
-          "close": 5424.0,
-          "volume": 15002.0
+          "close": 5415.0,
+          "volume": 0.0
         }
       ],
-      "change_1d": 0.630797773654912,
-      "change_20d": 8.39328537170263,
-      "change_60d": -9.524603836530442,
-      "volatility_20d": 43.6416817031248,
-      "range_percentile": 68.17237798546209,
+      "change_1d": 0.4638218923933124,
+      "change_20d": 8.213429256594718,
+      "change_60d": -9.674728940783982,
+      "volatility_20d": 43.63640246491716,
+      "range_percentile": 67.93873312564901,
       "range_low": 2798.0,
       "range_high": 6650.0
     },
@@ -98594,8 +98594,8 @@
       "category": "畜牧",
       "market": "CME",
       "unit": "美分/磅",
-      "price": 217.375,
-      "volume": 1810.0,
+      "price": 219.77499389648438,
+      "volume": 28040.0,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -99858,15 +99858,15 @@
         },
         {
           "date": "2026-12-08",
-          "close": 217.375,
-          "volume": 1810.0
+          "close": 219.77499389648438,
+          "volume": 28040.0
         }
       ],
-      "change_1d": -0.8212629299394814,
-      "change_20d": 0.5434796800848796,
-      "change_60d": -2.1934758155230605,
-      "volatility_20d": 13.387827564622127,
-      "range_percentile": 14.906825037933727,
+      "change_1d": 0.2737496686996188,
+      "change_20d": 1.6535601289106472,
+      "change_60d": -1.113613544888925,
+      "volatility_20d": 13.041397746588926,
+      "range_percentile": 19.875756186680373,
       "range_low": 210.1750030517578,
       "range_high": 258.4750061035156
     },
@@ -104257,16 +104257,16 @@
       "region": "美国",
       "segment": "长期国债",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 80.6,
-      "shares_outstanding": 616300000,
-      "shares_change": -1600000.0,
-      "shares_change_pct": -0.2589415763068458,
-      "estimated_flow": -128959999.99999999,
-      "flow_5d": 1130570000.0,
-      "flow_20d": 1555738000.0,
-      "aum": 49673780000.0,
-      "flow_intensity": -0.2596138244361512,
+      "as_of": "2026-12-08",
+      "nav": 80.34,
+      "shares_outstanding": 613700000,
+      "shares_change": -2600000.0,
+      "shares_change_pct": -0.42187246470874573,
+      "estimated_flow": -208884000.0,
+      "flow_5d": 1568552000.0,
+      "flow_20d": 1559872000.0,
+      "aum": 49304658000.0,
+      "flow_intensity": -0.42365976861658794,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -104274,11 +104274,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 81.28,
-          "shares_outstanding": 584100000
-        },
         {
           "date": "2026-10-26",
           "nav": 81.66,
@@ -104428,6 +104423,11 @@
           "date": "2026-12-07",
           "nav": 80.6,
           "shares_outstanding": 616300000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 80.34,
+          "shares_outstanding": 613700000
         }
       ]
     },
@@ -104438,15 +104438,15 @@
       "region": "中国香港",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 22.49,
+      "as_of": "2026-12-08",
+      "nav": 22.65,
       "shares_outstanding": 59550000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
       "flow_5d": 0.0,
       "flow_20d": 81297000.0,
-      "aum": 1339279500.0,
+      "aum": 1348807500.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -104455,11 +104455,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239657/ishares-msci-hong-kong-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 21.74,
-          "shares_outstanding": 55350000
-        },
         {
           "date": "2026-10-26",
           "nav": 22.0,
@@ -104608,6 +104603,11 @@
         {
           "date": "2026-12-07",
           "nav": 22.49,
+          "shares_outstanding": 59550000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 22.65,
           "shares_outstanding": 59550000
         }
       ]
@@ -104795,16 +104795,16 @@
       "region": "美国",
       "segment": "大盘",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 724.29,
-      "shares_outstanding": 1145100000,
-      "shares_change": -2000000.0,
-      "shares_change_pct": -0.1743527155435446,
-      "estimated_flow": -1448580000.0,
-      "flow_5d": -10447699500.0,
-      "flow_20d": -7066250500.0,
-      "aum": 829384479000.0,
-      "flow_intensity": -0.17465723517596715,
+      "as_of": "2026-12-08",
+      "nav": 727.77,
+      "shares_outstanding": 1148900000,
+      "shares_change": 3800000.0,
+      "shares_change_pct": 0.33184874683433757,
+      "estimated_flow": 2765526000.0,
+      "flow_5d": -8498571500.0,
+      "flow_20d": -6568844500.0,
+      "aum": 836134953000.0,
+      "flow_intensity": 0.3307511532770476,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -104812,11 +104812,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 763.23,
-          "shares_outstanding": 1144550000
-        },
         {
           "date": "2026-10-26",
           "nav": 768.56,
@@ -104966,6 +104961,11 @@
           "date": "2026-12-07",
           "nav": 724.29,
           "shares_outstanding": 1145100000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 727.77,
+          "shares_outstanding": 1148900000
         }
       ]
     },
@@ -104976,16 +104976,16 @@
       "region": "美国",
       "segment": "小盘",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 271.3,
-      "shares_outstanding": 269600000,
-      "shares_change": -1800000.0,
-      "shares_change_pct": -0.6632277081798084,
-      "estimated_flow": -488340000.0,
-      "flow_5d": -2322294000.0,
-      "flow_20d": -2319552500.0,
-      "aum": 73142480000.0,
-      "flow_intensity": -0.6676557863501483,
+      "as_of": "2026-12-08",
+      "nav": 270.43,
+      "shares_outstanding": 270550000,
+      "shares_change": 950000.0,
+      "shares_change_pct": 0.35237388724035607,
+      "estimated_flow": 256908500.0,
+      "flow_5d": -2010627500.0,
+      "flow_20d": -2610144000.0,
+      "aum": 73164836500.0,
+      "flow_intensity": 0.35113657364627615,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -104993,11 +104993,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 276.68,
-          "shares_outstanding": 268300000
-        },
         {
           "date": "2026-10-23",
           "nav": 275.88,
@@ -105147,6 +105142,11 @@
           "date": "2026-12-07",
           "nav": 271.3,
           "shares_outstanding": 269600000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 270.43,
+          "shares_outstanding": 270550000
         }
       ]
     },
@@ -105157,15 +105157,15 @@
       "region": "发达市场(除美国)",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 94.29,
+      "as_of": "2026-12-08",
+      "nav": 94.26,
       "shares_outstanding": 1990400000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
-      "flow_5d": 754920000.0,
-      "flow_20d": 1359886000.0,
-      "aum": 187674816000.0,
+      "flow_5d": 379320000.0,
+      "flow_20d": 1184422000.0,
+      "aum": 187615104000.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -105174,11 +105174,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/244049/ishares-core-msci-eafe-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 95.56,
-          "shares_outstanding": 1969000000
-        },
         {
           "date": "2026-10-26",
           "nav": 95.99,
@@ -105328,6 +105323,11 @@
           "date": "2026-12-07",
           "nav": 94.29,
           "shares_outstanding": 1990400000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 94.26,
+          "shares_outstanding": 1990400000
         }
       ]
     },
@@ -105338,15 +105338,15 @@
       "region": "新兴市场",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 58.1,
+      "as_of": "2026-12-08",
+      "nav": 58.42,
       "shares_outstanding": 464400000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
       "flow_5d": 0.0,
       "flow_20d": 51502500.0,
-      "aum": 26981640000.0,
+      "aum": 27130248000.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -105355,11 +105355,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239637/ishares-msci-emerging-markets-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 61.89,
-          "shares_outstanding": 463500000
-        },
         {
           "date": "2026-10-26",
           "nav": 61.85,
@@ -105509,6 +105504,11 @@
           "date": "2026-12-07",
           "nav": 58.1,
           "shares_outstanding": 464400000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 58.42,
+          "shares_outstanding": 464400000
         }
       ]
     },
@@ -105519,15 +105519,15 @@
       "region": "日本",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 89.41,
+      "as_of": "2026-12-08",
+      "nav": 89.46,
       "shares_outstanding": 255900000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
       "flow_5d": -217680000.0,
-      "flow_20d": -11278500.0,
-      "aum": 22880019000.0,
+      "flow_20d": -25009500.0,
+      "aum": 22892814000.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -105536,11 +105536,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239665/ishares-msci-japan-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 93.97,
-          "shares_outstanding": 249750000
-        },
         {
           "date": "2026-10-26",
           "nav": 94.42,
@@ -105690,6 +105685,11 @@
           "date": "2026-12-07",
           "nav": 89.41,
           "shares_outstanding": 255900000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 89.46,
+          "shares_outstanding": 255900000
         }
       ]
     },
@@ -105700,15 +105700,15 @@
       "region": "中国",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 46.93,
+      "as_of": "2026-12-08",
+      "nav": 47.23,
       "shares_outstanding": 113400000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
       "flow_5d": 19116000.0,
       "flow_20d": 59502000.0,
-      "aum": 5321862000.0,
+      "aum": 5355882000.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -105717,11 +105717,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239619/ishares-msci-china-etf",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 48.99,
-          "shares_outstanding": 112200000
-        },
         {
           "date": "2026-10-23",
           "nav": 49.12,
@@ -105871,6 +105866,11 @@
           "date": "2026-12-07",
           "nav": 46.93,
           "shares_outstanding": 113400000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 47.23,
+          "shares_outstanding": 113400000
         }
       ]
     },
@@ -105881,16 +105881,16 @@
       "region": "印度",
       "segment": "综合",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 53.0,
+      "as_of": "2026-12-08",
+      "nav": 53.19,
       "shares_outstanding": 142700000,
-      "shares_change": 200000.0,
-      "shares_change_pct": 0.14035087719298245,
-      "estimated_flow": 10600000.0,
-      "flow_5d": 47512500.0,
-      "flow_20d": 949016500.0,
-      "aum": 7563100000.0,
-      "flow_intensity": 0.1401541695865452,
+      "shares_change": 0.0,
+      "shares_change_pct": 0.0,
+      "estimated_flow": 0.0,
+      "flow_5d": 31672500.0,
+      "flow_20d": 815532500.0,
+      "aum": 7590213000.0,
+      "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -105898,11 +105898,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239659/ishares-msci-india-etf",
       "history": [
-        {
-          "date": "2026-10-23",
-          "nav": 46.43,
-          "shares_outstanding": 122750000
-        },
         {
           "date": "2026-10-26",
           "nav": 46.65,
@@ -106052,6 +106047,11 @@
           "date": "2026-12-07",
           "nav": 53.0,
           "shares_outstanding": 142700000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 53.19,
+          "shares_outstanding": 142700000
         }
       ]
     },
@@ -106062,15 +106062,15 @@
       "region": "美国",
       "segment": "综合债",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 95.64,
+      "as_of": "2026-12-08",
+      "nav": 95.53,
       "shares_outstanding": 1443000000,
       "shares_change": 0.0,
       "shares_change_pct": 0.0,
       "estimated_flow": 0.0,
       "flow_5d": -123772999.99999999,
       "flow_20d": 161737000.0,
-      "aum": 138008520000.0,
+      "aum": 137849790000.0,
       "flow_intensity": 0.0,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
@@ -106079,11 +106079,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239458/ishares-core-total-us-bond-market-etf",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 96.1,
-          "shares_outstanding": 1450900000
-        },
         {
           "date": "2026-10-23",
           "nav": 95.91,
@@ -106233,6 +106228,11 @@
           "date": "2026-12-07",
           "nav": 95.64,
           "shares_outstanding": 1443000000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 95.53,
+          "shares_outstanding": 1443000000
         }
       ]
     },
@@ -106243,16 +106243,16 @@
       "region": "美国",
       "segment": "高收益债",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 76.1,
-      "shares_outstanding": 228100000,
-      "shares_change": 3400000.0,
-      "shares_change_pct": 1.5131286159323543,
-      "estimated_flow": 258739999.99999997,
-      "flow_5d": 259745999.99999997,
-      "flow_20d": -391809000.0,
-      "aum": 17358410000.0,
-      "flow_intensity": 1.490574309513371,
+      "as_of": "2026-12-08",
+      "nav": 76.17,
+      "shares_outstanding": 227300000,
+      "shares_change": -800000.0,
+      "shares_change_pct": -0.35072336694432266,
+      "estimated_flow": -60936000.0,
+      "flow_5d": 37844999.99999997,
+      "flow_20d": -498999000.0,
+      "aum": 17313441000.0,
+      "flow_intensity": -0.3519577650681918,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -106260,11 +106260,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 76.87,
-          "shares_outstanding": 214700000
-        },
         {
           "date": "2026-10-23",
           "nav": 76.79,
@@ -106414,6 +106409,11 @@
           "date": "2026-12-07",
           "nav": 76.1,
           "shares_outstanding": 228100000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 76.17,
+          "shares_outstanding": 227300000
         }
       ]
     },
@@ -106424,16 +106424,16 @@
       "region": "新兴市场",
       "segment": "主权债",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 89.87,
-      "shares_outstanding": 142800000,
-      "shares_change": -2200000.0,
-      "shares_change_pct": -1.5172413793103448,
-      "estimated_flow": -197714000.0,
-      "flow_5d": -358274000.0,
-      "flow_20d": -582862000.0,
-      "aum": 12833436000.0,
-      "flow_intensity": -1.5406162464985995,
+      "as_of": "2026-12-08",
+      "nav": 90.01,
+      "shares_outstanding": 140300000,
+      "shares_change": -2500000.0,
+      "shares_change_pct": -1.7507002801120448,
+      "estimated_flow": -225025000.0,
+      "flow_5d": -674219000.0,
+      "flow_20d": -927370000.0,
+      "aum": 12628403000.0,
+      "flow_intensity": -1.7818959372772631,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -106441,11 +106441,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239572/ishares-jp-morgan-usd-emerging-markets-bond-etf",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 91.44,
-          "shares_outstanding": 140800000
-        },
         {
           "date": "2026-10-23",
           "nav": 91.52,
@@ -106595,6 +106590,11 @@
           "date": "2026-12-07",
           "nav": 89.87,
           "shares_outstanding": 142800000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 90.01,
+          "shares_outstanding": 140300000
         }
       ]
     },
@@ -106605,16 +106605,16 @@
       "region": "全球",
       "segment": "贵金属",
       "issuer": "iShares",
-      "as_of": "2026-12-07",
-      "nav": 41.01,
-      "shares_outstanding": 553000000,
-      "shares_change": -900000.0,
-      "shares_change_pct": -0.16248420292471566,
-      "estimated_flow": -36909000.0,
-      "flow_5d": -197206500.0,
-      "flow_20d": -356487000.0,
-      "aum": 22678530000.0,
-      "flow_intensity": -0.162748643761302,
+      "as_of": "2026-12-08",
+      "nav": 41.21,
+      "shares_outstanding": 554350000,
+      "shares_change": 1350000.0,
+      "shares_change_pct": 0.244122965641953,
+      "estimated_flow": 55633500.0,
+      "flow_5d": -141573000.0,
+      "flow_20d": -230428500.0,
+      "aum": 22844763500.0,
+      "flow_intensity": 0.24352845675114998,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -106622,11 +106622,6 @@
       "history_observations": 31,
       "url": "https://www.ishares.com/us/products/239855/ishares-silver-trust-fund",
       "history": [
-        {
-          "date": "2026-10-22",
-          "nav": 50.41,
-          "shares_outstanding": 551300000
-        },
         {
           "date": "2026-10-23",
           "nav": 48.66,
@@ -106776,6 +106771,11 @@
           "date": "2026-12-07",
           "nav": 41.01,
           "shares_outstanding": 553000000
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 41.21,
+          "shares_outstanding": 554350000
         }
       ]
     }
@@ -106904,16 +106904,36 @@
   "gdelt_news": [
     {
       "theme": "AI",
-      "title": "比特币暴涨超8 %， 国际油价暗盘 、 黄金白银集体走高 _ 东方财富网",
+      "title": "黄金时间 · 每日论金 ： 短期博弈VS长期支撑 金价陷入拉锯 _ 东方财富网",
       "source": "finance.eastmoney.com",
-      "published_at": "20261206T16000",
-      "url": "https://finance.eastmoney.com/a/202612063948593541.html",
+      "published_at": "20261208T17150",
+      "url": "https://finance.eastmoney.com/a/202612083950319530.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "半导体",
+      "title": "黄金 、 白银 ， 短线下跌 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "published_at": "20261208T17150",
+      "url": "https://finance.eastmoney.com/a/202612083950408544.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "能源",
+      "title": "贺利氏 ： 2027年贵金属走势或进一步分化 黄金白银具备复苏潜力 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "published_at": "20261208T17150",
+      "url": "https://finance.eastmoney.com/a/202612083950324011.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "贵金属",
       "title": "1 Reliable Growth ETF Id Own Even if the Market Crashed Tomorrow",
       "source": "aol.com",
       "published_at": "20261207T11450",
@@ -106923,7 +106943,37 @@
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "能源",
+      "theme": "央行",
+      "title": "Precio del oro : cotiza a US$3 . 800 la onza a la espera de la decisión de la Fed sobre las tasas",
+      "source": "mdzol.com",
+      "published_at": "20261208T17150",
+      "url": "https://www.mdzol.com/economia/2026/12/8/leve-suba-del-oro-cotiza-a-us3800-la-onza-a-la-espera-de-la-decision-de-la-fed-sobre-las-tasas-2000764.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "ETF",
+      "title": "Fed poised to raise interest rates despite Trump demands for cuts",
+      "source": "wptv.com",
+      "published_at": "20261208T17150",
+      "url": "https://www.wptv.com/life/money/fed-poised-to-raise-interest-rates-despite-trumps-demands-for-cuts",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "通胀",
+      "title": "The Fed is expected to raise interest rates on Wednesday . How many more hikes could follow in 2027 ? ",
+      "source": "cbsnews.com",
+      "published_at": "20261208T17150",
+      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "商品",
       "title": "The CIO at $1 . 6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
       "source": "aol.com",
       "published_at": "20261207T11450",
@@ -106933,73 +106983,23 @@
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "贵金属",
-      "title": "Top Morgan Stanley Strategist Says : Buy U . S . Stocks Now . Should You Be Bullish ? ",
-      "source": "fool.com",
-      "published_at": "20261206T16000",
-      "url": "https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/",
+      "theme": "汇率",
+      "title": "持续拉涨 ， 现货黄金再突破3800美元关口 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "published_at": "20261208T17150",
+      "url": "https://finance.eastmoney.com/a/202612083950417864.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道反映权益市场或个股线索，需结合估值、盈利趋势和宏观环境判断其对整体风险偏好的影响。",
+      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "央行",
+      "theme": "宏观",
       "title": "If Youd Invested $5 , 000 in the Vanguard S & P 500 ETF ( VOO ) in 2016 , Here What Youd Have Today",
       "source": "aol.com",
       "published_at": "20261207T11450",
       "url": "https://www.aol.com/articles/youd-invested-5-000-vanguard-110201000.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "报道讨论ETF配置或资金动向，建议结合标的趋势、成交活跃度、份额变化和估算净申赎进一步判断。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "ETF",
-      "title": "Заседанията на централните банки в Швейцария и САЩ ще бъдат във фокуса на пазарите",
-      "source": "investor.bg",
-      "published_at": "20261207T11450",
-      "url": "https://www.investor.bg/a/538-pazari/440581-zasedaniyata-na-tsentralnite-banki-v-shveytsariya-i-sasht-shte-badat-vav-fokusa-na-pazarite",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“Заседанията на централните банки в Швейцария и САЩ ще бъдат във фокуса н”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "通胀",
-      "title": "Gold Price Today on December 07 , 2026",
-      "source": "aol.com",
-      "published_at": "20261207T11450",
-      "url": "https://www.aol.com/articles/gold-price-today-december-07-111005000.html",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "商品",
-      "title": "下周资本市场大事提醒 ： 中美11月CPI出炉 ； 恒生科技指数成份股扩容至50只 ； 美联储年内最后一次决议来袭",
-      "source": "baijiahao.baidu.com",
-      "published_at": "20261206T16000",
-      "url": "https://baijiahao.baidu.com/s?id=1883832648960643750",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "汇率",
-      "title": "Giá xăng dầu chiều nay 6 / 12 : E10 RON95 và E5 RON92 chính thức  về bờ , Diesel đã rất gần đáy , giá đầy bình xe máy Suzuki",
-      "source": "techz.vn",
-      "published_at": "20261206T16000",
-      "url": "https://www.techz.vn/178-1226-5-gia-xang-dau-chieu-nay-6-12-e10-ron95-va-e5-ron92-chinh-thuc-ve-bo-diesel-da-rat-gan-day-gia-day-binh-xe-may-suzuki-ylt719847.html",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“Giá xăng dầu chiều nay 6 / 12 : E10 RON95 và E5 RON92 chính thức về bờ ,”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "宏观",
-      "title": "What is happening in the US Treasury bond market ? ",
-      "source": "aol.com",
-      "published_at": "20261207T11450",
-      "url": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道关注债券收益率或利率预期变化，可能影响美元、黄金、权益估值及跨资产风险偏好。",
       "summary_method": "本地资产配置规则"
     }
   ],
@@ -107112,7 +107112,7 @@
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-08T15:45:38Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "OpenAI",
@@ -107124,7 +107124,7 @@
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-08T15:45:38Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "OpenAI",
@@ -107136,7 +107136,7 @@
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-08T15:45:38Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "Anthropic",
@@ -107148,7 +107148,7 @@
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:39Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "Anthropic",
@@ -107160,7 +107160,7 @@
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:39Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "Anthropic",
@@ -107172,7 +107172,7 @@
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:39Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "Anthropic",
@@ -107184,7 +107184,7 @@
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:39Z"
+      "verified_at": "2026-12-09T02:02:16Z"
     },
     {
       "provider": "Google",
@@ -107208,7 +107208,7 @@
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:40Z"
+      "verified_at": "2026-12-09T02:02:17Z"
     },
     {
       "provider": "Google",
@@ -107220,7 +107220,7 @@
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:40Z"
+      "verified_at": "2026-12-09T02:02:17Z"
     },
     {
       "provider": "xAI",
@@ -107232,7 +107232,7 @@
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-08T15:45:40Z"
+      "verified_at": "2026-12-09T02:02:18Z"
     },
     {
       "provider": "xAI",
@@ -107324,129 +107324,129 @@
       "segment": "上游",
       "group": "GPU / HBM",
       "constituents": "NVDA · AMD · MU · AVGO",
-      "leaders": "NVDA · AVGO · MU",
-      "change": -1.398,
-      "breadth": 0.0,
-      "relative_volume": 0.17,
-      "valuation_pe": 53.0,
-      "turnover_usd": 18305671193,
+      "leaders": "AVGO · NVDA · MU",
+      "change": -1.092,
+      "breadth": 25.0,
+      "relative_volume": 0.64,
+      "valuation_pe": 51.9,
+      "turnover_usd": 62201616165,
       "strength": 62,
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "上游",
       "group": "晶圆 / 设备",
       "constituents": "TSM · ASML · AMAT · LRCX",
-      "leaders": "AMAT · TSM · ASML",
-      "change": -0.258,
+      "leaders": "AMAT · ASML · LRCX",
+      "change": -0.151,
       "breadth": 25.0,
-      "relative_volume": 0.17,
-      "valuation_pe": 21.8,
-      "turnover_usd": 2347551262,
-      "strength": 64,
+      "relative_volume": 0.7,
+      "valuation_pe": 21.5,
+      "turnover_usd": 9580620126,
+      "strength": 67,
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "中游",
       "group": "云与算力平台",
       "constituents": "MSFT · GOOGL · AMZN · ORCL",
-      "leaders": "MSFT · AMZN · ORCL",
-      "change": 0.227,
-      "breadth": 50.0,
-      "relative_volume": 0.23,
-      "valuation_pe": 20.4,
-      "turnover_usd": 8031038270,
-      "strength": 71,
+      "leaders": "MSFT · ORCL · AMZN",
+      "change": 1.756,
+      "breadth": 75.0,
+      "relative_volume": 0.89,
+      "valuation_pe": 20.7,
+      "turnover_usd": 32281793038,
+      "strength": 88,
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "中游",
       "group": "电力 / 电网",
       "constituents": "CEG · ETN · PWR",
-      "leaders": "PWR · ETN · CEG",
-      "change": -1.541,
-      "breadth": 0.0,
-      "relative_volume": 0.14,
+      "leaders": "ETN · PWR · CEG",
+      "change": -0.653,
+      "breadth": 33.3,
+      "relative_volume": 0.86,
       "valuation_pe": null,
-      "turnover_usd": 378106516,
-      "strength": 62,
+      "turnover_usd": 2368440525,
+      "strength": 68,
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "中游",
       "group": "液冷 / 热管理",
       "constituents": "VRT · MOD",
       "leaders": "MOD · VRT",
-      "change": 0.317,
+      "change": -0.276,
       "breadth": 50.0,
-      "relative_volume": 0.22,
+      "relative_volume": 1.47,
       "valuation_pe": null,
-      "turnover_usd": 330945302,
-      "strength": 71,
+      "turnover_usd": 2070022600,
+      "strength": 80,
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "下游",
       "group": "应用 / SaaS",
       "constituents": "PLTR · CRM · NOW",
-      "leaders": "PLTR · NOW · CRM",
-      "change": 2.377,
-      "breadth": 100.0,
-      "relative_volume": 0.21,
-      "valuation_pe": 116.1,
-      "turnover_usd": 1535181705,
-      "strength": 88,
+      "leaders": "CRM · PLTR · NOW",
+      "change": 0.136,
+      "breadth": 33.3,
+      "relative_volume": 0.78,
+      "valuation_pe": 120.5,
+      "turnover_usd": 5209962752,
+      "strength": 71,
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "下游",
       "group": "机器人",
       "constituents": "BOTZ · ISRG",
-      "leaders": "BOTZ · ISRG",
-      "change": 0.374,
-      "breadth": 100.0,
-      "relative_volume": 0.25,
+      "leaders": "ISRG · BOTZ",
+      "change": -0.562,
+      "breadth": 50.0,
+      "relative_volume": 0.69,
       "valuation_pe": null,
-      "turnover_usd": 104938155,
-      "strength": 81,
+      "turnover_usd": 572232658,
+      "strength": 70,
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     },
     {
       "segment": "材料",
       "group": "铜 / 稀土材料",
       "constituents": "FCX · SCCO · MP",
-      "leaders": "SCCO · FCX · MP",
-      "change": -2.007,
-      "breadth": 0.0,
-      "relative_volume": 0.15,
+      "leaders": "FCX · SCCO · MP",
+      "change": -1.688,
+      "breadth": 33.3,
+      "relative_volume": 0.75,
       "valuation_pe": null,
-      "turnover_usd": 169416345,
+      "turnover_usd": 898518788,
       "strength": 62,
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-08T15:45:38Z"
+      "as_of": "2026-12-09T02:02:15Z"
     }
   ],
   "event_calendar": [
@@ -107585,12 +107585,12 @@
       "hit_rate_20d": 68.3,
       "avg_forward_return_20d": 1.11,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 69.6,
-      "baseline_avg_forward_return_20d": 1.25,
-      "excess_hit_rate_20d": -1.4,
+      "baseline_hit_rate_20d": 73.2,
+      "baseline_avg_forward_return_20d": 1.24,
+      "excess_hit_rate_20d": -4.9,
       "excess_return_20d": -0.14,
       "underlying_max_drawdown": -26.43,
-      "current_percentile": 13.8,
+      "current_percentile": 10.6,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107599,14 +107599,14 @@
       "symbol": "AGG",
       "sample_size": 43,
       "hit_rate_20d": 48.8,
-      "avg_forward_return_20d": 0.03,
+      "avg_forward_return_20d": 0.02,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 53.6,
-      "baseline_avg_forward_return_20d": 0.18,
-      "excess_hit_rate_20d": -4.7,
-      "excess_return_20d": -0.16,
+      "baseline_hit_rate_20d": 50.0,
+      "baseline_avg_forward_return_20d": 0.16,
+      "excess_hit_rate_20d": -1.2,
+      "excess_return_20d": -0.14,
       "underlying_max_drawdown": -17.24,
-      "current_percentile": 31.6,
+      "current_percentile": 30.8,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107617,12 +107617,12 @@
       "hit_rate_20d": 52.6,
       "avg_forward_return_20d": -0.07,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 53.6,
-      "baseline_avg_forward_return_20d": 0.5,
-      "excess_hit_rate_20d": -0.9,
-      "excess_return_20d": -0.57,
+      "baseline_hit_rate_20d": 57.1,
+      "baseline_avg_forward_return_20d": 0.47,
+      "excess_hit_rate_20d": -4.5,
+      "excess_return_20d": -0.54,
       "underlying_max_drawdown": -27.49,
-      "current_percentile": 4.3,
+      "current_percentile": 7.0,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107633,12 +107633,12 @@
       "hit_rate_20d": 68.4,
       "avg_forward_return_20d": 1.66,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 64.3,
-      "baseline_avg_forward_return_20d": 1.55,
-      "excess_hit_rate_20d": 4.1,
-      "excess_return_20d": 0.11,
+      "baseline_hit_rate_20d": 60.7,
+      "baseline_avg_forward_return_20d": 1.48,
+      "excess_hit_rate_20d": 7.7,
+      "excess_return_20d": 0.18,
       "underlying_max_drawdown": -34.89,
-      "current_percentile": 3.0,
+      "current_percentile": 2.0,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107646,15 +107646,15 @@
       "asset": "美元",
       "symbol": "UUP",
       "sample_size": 28,
-      "hit_rate_20d": 60.7,
-      "avg_forward_return_20d": 0.57,
+      "hit_rate_20d": 64.3,
+      "avg_forward_return_20d": 0.68,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 57.1,
-      "baseline_avg_forward_return_20d": 0.38,
-      "excess_hit_rate_20d": 3.6,
-      "excess_return_20d": 0.19,
+      "baseline_hit_rate_20d": 55.4,
+      "baseline_avg_forward_return_20d": 0.39,
+      "excess_hit_rate_20d": 8.9,
+      "excess_return_20d": 0.29,
       "underlying_max_drawdown": -10.38,
-      "current_percentile": 95.2,
+      "current_percentile": 96.7,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107666,11 +107666,11 @@
       "avg_forward_return_20d": 1.3,
       "baseline_sample_size": 56,
       "baseline_hit_rate_20d": 58.9,
-      "baseline_avg_forward_return_20d": 0.95,
+      "baseline_avg_forward_return_20d": 0.94,
       "excess_hit_rate_20d": 6.9,
-      "excess_return_20d": 0.35,
+      "excess_return_20d": 0.36,
       "underlying_max_drawdown": -52.47,
-      "current_percentile": 15.9,
+      "current_percentile": 15.3,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107679,14 +107679,14 @@
       "symbol": "EWH",
       "sample_size": 40,
       "hit_rate_20d": 50.0,
-      "avg_forward_return_20d": 0.03,
+      "avg_forward_return_20d": 0.06,
       "baseline_sample_size": 56,
-      "baseline_hit_rate_20d": 58.9,
+      "baseline_hit_rate_20d": 53.6,
       "baseline_avg_forward_return_20d": 0.66,
-      "excess_hit_rate_20d": -8.9,
-      "excess_return_20d": -0.63,
+      "excess_hit_rate_20d": -3.6,
+      "excess_return_20d": -0.6,
       "underlying_max_drawdown": -36.39,
-      "current_percentile": 36.8,
+      "current_percentile": 37.1,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     },
@@ -107695,14 +107695,14 @@
       "symbol": "ASHR",
       "sample_size": 43,
       "hit_rate_20d": 51.2,
-      "avg_forward_return_20d": 0.39,
+      "avg_forward_return_20d": 0.46,
       "baseline_sample_size": 56,
       "baseline_hit_rate_20d": 53.6,
-      "baseline_avg_forward_return_20d": 0.33,
+      "baseline_avg_forward_return_20d": 0.34,
       "excess_hit_rate_20d": -2.4,
-      "excess_return_20d": 0.06,
+      "excess_return_20d": 0.13,
       "underlying_max_drawdown": -44.14,
-      "current_percentile": 22.3,
+      "current_percentile": 19.8,
       "history_days": 1260,
       "method": "价格子模型使用20/60日动量与20日波动率；每个信号阈值仅由当时以前的扩展窗口确定，20日观察窗不重叠，并与无条件同期基准比较"
     }
@@ -107736,8 +107736,8 @@
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-08T15:45:44Z",
-  "generated_at": "2026-12-08T15:45:44Z",
+  "pricing_generated_at": "2026-12-09T02:02:20Z",
+  "generated_at": "2026-12-09T02:02:20Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -107746,138 +107746,138 @@
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-08T15:43:58Z",
-      "latency_ms": 12251
+      "updated_at": "2026-12-09T01:57:39Z",
+      "latency_ms": 9507
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-08T15:43:58Z",
-      "latency_ms": 303
+      "updated_at": "2026-12-09T01:57:41Z",
+      "latency_ms": 877
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-08T15:43:59Z",
-      "latency_ms": 0
+      "updated_at": "2026-12-09T01:57:43Z",
+      "latency_ms": 1939
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:09Z",
-      "latency_ms": 9856
+      "updated_at": "2026-12-09T01:57:53Z",
+      "latency_ms": 9799
     },
     {
       "key": "eia_energy",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:09Z",
-      "latency_ms": 294
+      "updated_at": "2026-12-09T01:57:53Z",
+      "latency_ms": 383
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:09Z",
-      "latency_ms": 0,
+      "updated_at": "2026-12-09T02:00:32Z",
+      "latency_ms": 157959,
       "message": "主源：Twelve Data复权日线；近60日多源核验 13/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:10Z",
-      "latency_ms": 452
+      "updated_at": "2026-12-09T02:00:32Z",
+      "latency_ms": 418
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:22Z",
-      "latency_ms": 12082
+      "updated_at": "2026-12-09T02:00:46Z",
+      "latency_ms": 13821
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:23Z",
-      "latency_ms": 76
+      "updated_at": "2026-12-09T02:00:47Z",
+      "latency_ms": 115
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:41Z",
-      "latency_ms": 17593,
+      "updated_at": "2026-12-09T02:01:05Z",
+      "latency_ms": 18367,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "cached",
-      "updated_at": "2026-12-08T02:27:09Z",
+      "updated_at": "2026-12-08T15:45:44Z",
       "message": "HTTPError"
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:42Z",
-      "latency_ms": 271
+      "updated_at": "2026-12-09T02:01:07Z",
+      "latency_ms": 509
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-08T15:44:43Z",
-      "latency_ms": 958
+      "updated_at": "2026-12-09T02:01:08Z",
+      "latency_ms": 1060
     },
     {
       "key": "gdelt_news",
       "status": "online",
-      "updated_at": "2026-12-08T15:45:37Z",
-      "latency_ms": 54124
+      "updated_at": "2026-12-09T02:02:15Z",
+      "latency_ms": 66431
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-08T02:27:09Z",
+      "updated_at": "2026-12-08T15:45:44Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-08T15:45:38Z",
+      "updated_at": "2026-12-09T02:02:16Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-08T15:45:38Z",
+      "updated_at": "2026-12-09T02:02:16Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-08T15:45:39Z",
-      "latency_ms": 302,
+      "updated_at": "2026-12-09T02:02:16Z",
+      "latency_ms": 311,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-08T15:45:40Z",
-      "latency_ms": 472,
+      "updated_at": "2026-12-09T02:02:17Z",
+      "latency_ms": 603,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-08T15:45:40Z",
-      "latency_ms": 421,
+      "updated_at": "2026-12-09T02:02:18Z",
+      "latency_ms": 318,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-08T15:45:41Z",
+      "updated_at": "2026-12-09T02:02:18Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-08T15:45:44Z",
+      "updated_at": "2026-12-09T02:02:20Z",
       "message": "ValueError"
     }
   ]
