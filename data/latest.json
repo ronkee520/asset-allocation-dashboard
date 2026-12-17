@@ -3,14 +3,14 @@
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF",
-      "price": 712.505,
-      "change_pct": 2.34935,
-      "volume": 13829443.0,
+      "price": 717.585,
+      "change_pct": 3.07908,
+      "volume": 55443879.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 744.0908,
       "price_avg_200": 735.4841,
-      "market_cap": 743018491178.0,
+      "market_cap": 748316045490.0,
       "exchange": "AMEX",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/SPY"
@@ -18,14 +18,14 @@
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 326.95,
-      "change_pct": 0.11636,
-      "volume": 7752192.0,
+      "price": 328.08,
+      "change_pct": 0.46238,
+      "volume": 34909505.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 345.7044,
       "price_avg_200": 309.9303,
-      "market_cap": 4751302790000.0,
+      "market_cap": 4767724176000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AAPL"
@@ -33,14 +33,14 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 133.665,
-      "change_pct": 8.42391,
-      "volume": 110866485.0,
+      "price": 137.94,
+      "change_pct": 11.89163,
+      "volume": 301442092.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 177.9176,
       "price_avg_200": 199.3668,
-      "market_cap": 3207960071243.0005,
+      "market_cap": 3310560073522.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA"
@@ -48,14 +48,14 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 436.49,
-      "change_pct": 3.36262,
-      "volume": 5630456.0,
+      "price": 439.245,
+      "change_pct": 4.01501,
+      "volume": 20981240.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 505.0522,
       "price_avg_200": 449.0156,
-      "market_cap": 3241457673100.0,
+      "market_cap": 3261916826550.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/MSFT"
@@ -63,14 +63,14 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 276.8129,
-      "change_pct": 4.065,
-      "volume": 6631829.05574,
+      "price": 279.6144,
+      "change_pct": 5.1182,
+      "volume": 22647441.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 300.219,
       "price_avg_200": 334.39725,
-      "market_cap": 3363110851271.0005,
+      "market_cap": 3397147397436.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL"
@@ -78,14 +78,14 @@
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 259.375,
-      "change_pct": 3.62979,
-      "volume": 9009023.34458,
+      "price": 259.52,
+      "change_pct": 3.68772,
+      "volume": 27468176.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 256.396,
       "price_avg_200": 249.267,
-      "market_cap": 2804647812500.0,
+      "market_cap": 2806215712000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMZN"
@@ -93,14 +93,14 @@
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 705.1472,
-      "change_pct": 4.01782,
-      "volume": 4645616.0,
+      "price": 703.76501,
+      "change_pct": 3.81393,
+      "volume": 12876278.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 650.219,
       "price_avg_200": 627.6238,
-      "market_cap": 1802526362077.0,
+      "market_cap": 1798993162862.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/META"
@@ -108,14 +108,14 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 352.095,
-      "change_pct": 5.60738,
-      "volume": 4061592.0,
+      "price": 356.33,
+      "change_pct": 6.87762,
+      "volume": 11596372.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 387.7574,
       "price_avg_200": 401.8496,
-      "market_cap": 1826133681931.0,
+      "market_cap": 1848098418400.0,
       "exchange": "NYSE",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/TSM"
@@ -123,14 +123,14 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 488.33,
-      "change_pct": 7.45517,
-      "volume": 7361138.0,
+      "price": 501.41,
+      "change_pct": 10.33337,
+      "volume": 21923536.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 498.9626,
       "price_avg_200": 449.2548,
-      "market_cap": 800905149700.0,
+      "market_cap": 822357526900.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMD"
@@ -138,14 +138,14 @@
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
-      "price": 298.045,
-      "change_pct": 2.06671,
-      "volume": 1317843.34694,
+      "price": 300.61,
+      "change_pct": 2.9451,
+      "volume": 5405789.0,
       "avg_volume": null,
       "pe": null,
       "price_avg_50": 327.5902,
       "price_avg_200": 325.64114,
-      "market_cap": 791491282450.0,
+      "market_cap": 798302922100.0,
       "exchange": "NYSE",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/JPM"
@@ -155,10 +155,10 @@
     {
       "symbol": "AMAT",
       "name": "AMAT",
-      "price": 322.3999938964844,
-      "change_pct": 5.739586864649593,
-      "volume": 969741.0,
-      "avg_volume": 7860765.0,
+      "price": 324.0400085449219,
+      "change_pct": 6.277472952307006,
+      "volume": 4187611.0,
+      "avg_volume": 7861760.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/AMAT/"
@@ -166,39 +166,39 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 488.33,
-      "change_pct": 7.45517,
-      "volume": 7361138.0,
-      "avg_volume": 34420710.0,
+      "price": 501.41,
+      "change_pct": 10.33337,
+      "volume": 21923536.0,
+      "avg_volume": 34427205.0,
       "pe": 97.521,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMD",
       "price_avg_50": 498.9626,
       "price_avg_200": 449.2548,
-      "market_cap": 800905149700.0,
+      "market_cap": 822357526900.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 259.375,
-      "change_pct": 3.62979,
-      "volume": 9009023.34458,
-      "avg_volume": 43226940.0,
+      "price": 259.52,
+      "change_pct": 3.68772,
+      "volume": 27468176.0,
+      "avg_volume": 43230095.0,
       "pe": 19.959,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMZN",
       "price_avg_50": 256.396,
       "price_avg_200": 249.267,
-      "market_cap": 2804647812500.0,
+      "market_cap": 2806215712000.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ASML",
       "name": "ASML",
-      "price": 1398.31005859375,
-      "change_pct": 5.178801895447727,
-      "volume": 397032.0,
+      "price": 1391.31005859375,
+      "change_pct": 4.652272311580941,
+      "volume": 1318925.0,
       "avg_volume": 1789070.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -207,10 +207,10 @@
     {
       "symbol": "AVGO",
       "name": "AVGO",
-      "price": 382.2500915527344,
-      "change_pct": 5.980397946925398,
-      "volume": 7497968.0,
-      "avg_volume": 33439990.0,
+      "price": 385.0799865722656,
+      "change_pct": 6.764997890642022,
+      "volume": 26222465.0,
+      "avg_volume": 33444480.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/AVGO/"
@@ -218,9 +218,9 @@
     {
       "symbol": "BOTZ",
       "name": "BOTZ",
-      "price": 30.614999771118164,
-      "change_pct": 2.734901191017647,
-      "volume": 231094.0,
+      "price": 30.925399780273438,
+      "change_pct": 3.7765119866623786,
+      "volume": 825669.0,
       "avg_volume": 1293145.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -229,9 +229,9 @@
     {
       "symbol": "CEG",
       "name": "CEG",
-      "price": 261.6600036621094,
-      "change_pct": 3.8333347865513456,
-      "volume": 567103.0,
+      "price": 266.010009765625,
+      "change_pct": 5.5595276847718145,
+      "volume": 3306469.0,
       "avg_volume": 3961455.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -240,10 +240,10 @@
     {
       "symbol": "CRM",
       "name": "CRM",
-      "price": 157.52999877929688,
-      "change_pct": 0.484783112919418,
-      "volume": 1200638.0,
-      "avg_volume": 9758180.0,
+      "price": 159.07000732421875,
+      "change_pct": 1.4671193398454463,
+      "volume": 8121049.0,
+      "avg_volume": 9761270.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRM/"
@@ -251,9 +251,9 @@
     {
       "symbol": "ETN",
       "name": "ETN",
-      "price": 331.5050048828125,
-      "change_pct": 5.159565776012354,
-      "volume": 503061.0,
+      "price": 330.7799987792969,
+      "change_pct": 4.92958032810753,
+      "volume": 2383371.0,
       "avg_volume": 2955425.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -262,10 +262,10 @@
     {
       "symbol": "FCX",
       "name": "FCX",
-      "price": 49.814998626708984,
-      "change_pct": 3.543957586212465,
-      "volume": 2016969.0,
-      "avg_volume": 16835900.0,
+      "price": 50.45500183105469,
+      "change_pct": 4.874248993874608,
+      "volume": 8989737.0,
+      "avg_volume": 16836610.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FCX/"
@@ -273,24 +273,24 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 276.8129,
-      "change_pct": 4.065,
-      "volume": 6631829.05574,
-      "avg_volume": 37491295.0,
+      "price": 279.6144,
+      "change_pct": 5.1182,
+      "volume": 22647441.0,
+      "avg_volume": 37496915.0,
       "pe": 13.718,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL",
       "price_avg_50": 300.219,
       "price_avg_200": 334.39725,
-      "market_cap": 3363110851271.0005,
+      "market_cap": 3397147397436.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ISRG",
       "name": "ISRG",
-      "price": 404.30999755859375,
-      "change_pct": -0.7024131873228479,
-      "volume": 282287.0,
+      "price": 410.3500061035156,
+      "change_pct": 0.7809987403076812,
+      "volume": 1269108.0,
       "avg_volume": 2157010.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -299,10 +299,10 @@
     {
       "symbol": "LRCX",
       "name": "LRCX",
-      "price": 197.80999755859375,
-      "change_pct": 6.999514676896967,
-      "volume": 2797126.0,
-      "avg_volume": 13154370.0,
+      "price": 197.41000366210938,
+      "change_pct": 6.783149713923486,
+      "volume": 7663560.0,
+      "avg_volume": 13156260.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LRCX/"
@@ -310,9 +310,9 @@
     {
       "symbol": "MOD",
       "name": "MOD",
-      "price": 253.5,
-      "change_pct": 0.1619991576284896,
-      "volume": 429218.0,
+      "price": 253.36000061035156,
+      "change_pct": 0.10668310734038844,
+      "volume": 1547858.0,
       "avg_volume": 4853710.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -321,9 +321,9 @@
     {
       "symbol": "MP",
       "name": "MP",
-      "price": 33.981300354003906,
-      "change_pct": 4.493542053107102,
-      "volume": 1369258.0,
+      "price": 33.095001220703125,
+      "change_pct": 1.76814500260003,
+      "volume": 6964247.0,
       "avg_volume": 6826745.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -332,25 +332,25 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 436.49,
-      "change_pct": 3.36262,
-      "volume": 5630456.0,
-      "avg_volume": 27793165.0,
+      "price": 439.245,
+      "change_pct": 4.01501,
+      "volume": 20981240.0,
+      "avg_volume": 27795715.0,
       "pe": 21.994,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/MSFT",
       "price_avg_50": 505.0522,
       "price_avg_200": 449.0156,
-      "market_cap": 3241457673100.0,
+      "market_cap": 3261916826550.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "MU",
       "name": "MU",
-      "price": 829.760009765625,
-      "change_pct": 3.488448659223242,
-      "volume": 11840538.0,
-      "avg_volume": 39934130.0,
+      "price": 842.1799926757812,
+      "change_pct": 5.037480606556066,
+      "volume": 33153513.0,
+      "avg_volume": 39962680.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MU/"
@@ -358,10 +358,10 @@
     {
       "symbol": "NOW",
       "name": "NOW",
-      "price": 77.41000366210938,
-      "change_pct": 1.9760241439017667,
-      "volume": 2780801.0,
-      "avg_volume": 18997325.0,
+      "price": 78.84500122070312,
+      "change_pct": 3.866417358716001,
+      "volume": 13706885.0,
+      "avg_volume": 19002065.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/NOW/"
@@ -369,25 +369,25 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 133.665,
-      "change_pct": 8.42391,
-      "volume": 110866485.0,
-      "avg_volume": 328344380.0,
+      "price": 137.94,
+      "change_pct": 11.89163,
+      "volume": 301442092.0,
+      "avg_volume": 328519270.0,
       "pe": 13.185,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA",
       "price_avg_50": 177.9176,
       "price_avg_200": 199.3668,
-      "market_cap": 3207960071243.0005,
+      "market_cap": 3310560073522.0,
       "exchange": "NASDAQ"
     },
     {
       "symbol": "ORCL",
       "name": "ORCL",
-      "price": 119.75499725341797,
-      "change_pct": 6.524639035707502,
-      "volume": 10373932.0,
-      "avg_volume": 38366040.0,
+      "price": 119.87000274658203,
+      "change_pct": 6.626938888969569,
+      "volume": 34389803.0,
+      "avg_volume": 38375090.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ORCL/"
@@ -395,10 +395,10 @@
     {
       "symbol": "PLTR",
       "name": "PLTR",
-      "price": 190.4051055908203,
-      "change_pct": 4.06924934616808,
-      "volume": 3415316.0,
-      "avg_volume": 19996825.0,
+      "price": 195.27000427246094,
+      "change_pct": 6.728245029989233,
+      "volume": 13401380.0,
+      "avg_volume": 19999535.0,
       "pe": 119.582,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PLTR/"
@@ -406,9 +406,9 @@
     {
       "symbol": "PWR",
       "name": "PWR",
-      "price": 646.6199951171875,
-      "change_pct": 6.701207025816025,
-      "volume": 288100.0,
+      "price": 652.1699829101562,
+      "change_pct": 7.617031468239888,
+      "volume": 1034689.0,
       "avg_volume": 1547500.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -417,9 +417,9 @@
     {
       "symbol": "SCCO",
       "name": "SCCO",
-      "price": 138.8350067138672,
-      "change_pct": 3.6855959987555975,
-      "volume": 409830.0,
+      "price": 138.9499969482422,
+      "change_pct": 3.7714736982451758,
+      "volume": 2595949.0,
       "avg_volume": 1733860.0,
       "pe": null,
       "source": "Yahoo Finance",
@@ -428,25 +428,25 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 352.095,
-      "change_pct": 5.60738,
-      "volume": 4061592.0,
-      "avg_volume": 16648450.0,
+      "price": 356.33,
+      "change_pct": 6.87762,
+      "volume": 11596372.0,
+      "avg_volume": 16652515.0,
       "pe": 21.27,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/TSM",
       "price_avg_50": 387.7574,
       "price_avg_200": 401.8496,
-      "market_cap": 1826133681931.0,
+      "market_cap": 1848098418400.0,
       "exchange": "NYSE"
     },
     {
       "symbol": "VRT",
       "name": "VRT",
-      "price": 193.625,
-      "change_pct": 6.898357411998912,
-      "volume": 1547140.0,
-      "avg_volume": 6099275.0,
+      "price": 190.34500122070312,
+      "change_pct": 5.087504052049541,
+      "volume": 4749639.0,
+      "avg_volume": 6099780.0,
       "pe": null,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VRT/"
@@ -496,7 +496,7 @@
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-17T15:15:22Z",
+  "valuation_generated_at": "2026-12-17T20:41:24Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,27 +671,27 @@
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.71492,
-      "change_pct": -0.045698192,
-      "previous_close": 6.71799,
+      "price": 6.71199,
+      "change_pct": 0.001340902,
+      "previous_close": 6.7119,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.07012,
-      "change_pct": 0.34130973,
-      "previous_close": 1.06648,
+      "price": 1.07279,
+      "change_pct": 0.0046609616,
+      "previous_close": 1.07274,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 161.49229,
-      "change_pct": -0.46529611,
-      "previous_close": 162.24722,
+      "price": 161.48381,
+      "change_pct": 0.015477631,
+      "previous_close": 161.45882,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     }
@@ -76800,8 +76800,8 @@
       "category": "贵金属",
       "market": "COMEX",
       "unit": "美元/盎司",
-      "price": 3680.699951171875,
-      "volume": 67335.0,
+      "price": 3728.0,
+      "volume": 106040.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -78064,15 +78064,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3680.699951171875,
-          "volume": 67335.0
+          "close": 3728.0,
+          "volume": 106040.0
         }
       ],
-      "change_1d": 1.1514758101985878,
-      "change_20d": -1.6355314885238448,
-      "change_60d": -14.767042552630949,
-      "volatility_20d": 31.356569740122126,
-      "range_percentile": 9.168055952752358,
+      "change_1d": 2.4513562156459168,
+      "change_20d": -0.37146643968332116,
+      "change_60d": -13.671728318243959,
+      "volatility_20d": 32.299190785823924,
+      "range_percentile": 11.791464096297837,
       "range_low": 3515.39990234375,
       "range_high": 5318.39990234375
     },
@@ -78082,8 +78082,8 @@
       "category": "贵金属",
       "market": "COMEX",
       "unit": "美元/盎司",
-      "price": 43.38999938964844,
-      "volume": 28149.0,
+      "price": 43.78499984741211,
+      "volume": 39902.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -79346,15 +79346,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 43.38999938964844,
-          "volume": 28149.0
+          "close": 43.78499984741211,
+          "volume": 39902.0
         }
       ],
-      "change_1d": 4.854882302657115,
-      "change_20d": -3.57563754755974,
-      "change_60d": -32.605391508006356,
-      "volatility_20d": 59.72856698547474,
-      "range_percentile": 4.44900715324341,
+      "change_1d": 5.809427753012342,
+      "change_20d": -2.697839256615975,
+      "change_60d": -31.991865313500522,
+      "volatility_20d": 60.810087066345744,
+      "range_percentile": 4.975477855278747,
       "range_low": 40.051998138427734,
       "range_high": 115.08000183105469
     },
@@ -79364,8 +79364,8 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 1307.4000244140625,
-      "volume": 20114.0,
+      "price": 1317.199951171875,
+      "volume": 28703.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -80628,15 +80628,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1307.4000244140625,
-          "volume": 20114.0
+          "close": 1317.199951171875,
+          "volume": 28703.0
         }
       ],
-      "change_1d": 3.8608177391779908,
-      "change_20d": -3.874711573990852,
-      "change_60d": -25.107403277612804,
-      "volatility_20d": 45.0061373625269,
-      "range_percentile": 4.0968345748615,
+      "change_1d": 4.639331115224943,
+      "change_20d": -3.1541816913555176,
+      "change_60d": -24.546028068131143,
+      "volatility_20d": 45.95254594655177,
+      "range_percentile": 4.7051478895966,
       "range_low": 1241.4000244140625,
       "range_high": 2852.39990234375
     },
@@ -80646,8 +80646,8 @@
       "category": "贵金属",
       "market": "NYMEX",
       "unit": "美元/盎司",
-      "price": 917.0,
-      "volume": 4501.0,
+      "price": 923.0,
+      "volume": 6392.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -81910,15 +81910,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 917.0,
-          "volume": 4501.0
+          "close": 923.0,
+          "volume": 6392.0
         }
       ],
-      "change_1d": 7.163724076018552,
-      "change_20d": -3.483841325806203,
-      "change_60d": -27.100724842807423,
-      "volatility_20d": 56.86682332920942,
-      "range_percentile": 6.4161957808055465,
+      "change_1d": 7.864904386221494,
+      "change_20d": -2.8523288372073297,
+      "change_60d": -26.623739400121327,
+      "volatility_20d": 58.03729387612584,
+      "range_percentile": 6.864358338935517,
       "range_low": 831.0999755859375,
       "range_high": 2169.89990234375
     },
@@ -81928,8 +81928,8 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/磅",
-      "price": 5.447000026702881,
-      "volume": 26930.0,
+      "price": 5.489999771118164,
+      "volume": 36457.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -83192,15 +83192,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 5.447000026702881,
-          "volume": 26930.0
+          "close": 5.489999771118164,
+          "volume": 36457.0
         }
       ],
-      "change_1d": 4.29871107419979,
-      "change_20d": -3.754750256807071,
-      "change_60d": -18.433662047267994,
-      "volatility_20d": 34.08365243798548,
-      "range_percentile": 14.199881891592407,
+      "change_1d": 5.122066663891012,
+      "change_20d": -2.994970355971005,
+      "change_60d": -17.789760511071183,
+      "volatility_20d": 35.53153965378955,
+      "range_percentile": 16.919662757668448,
       "range_low": 5.222499847412109,
       "range_high": 6.803500175476074
     },
@@ -83210,8 +83210,8 @@
       "category": "工业金属",
       "market": "COMEX",
       "unit": "美元/吨",
-      "price": 2765.25,
-      "volume": 1118.0,
+      "price": 2795.5,
+      "volume": 1284.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -84474,16 +84474,16 @@
         },
         {
           "date": "2026-12-17",
-          "close": 2765.25,
-          "volume": 1118.0
+          "close": 2795.5,
+          "volume": 1284.0
         }
       ],
-      "change_1d": -4.630108639420594,
-      "change_20d": -5.2672147995889045,
-      "change_60d": -19.49195720212533,
-      "volatility_20d": 25.038324635929843,
+      "change_1d": -3.58682531470943,
+      "change_20d": -4.230900993490927,
+      "change_60d": -18.61125263847442,
+      "volatility_20d": 22.91262953685159,
       "range_percentile": 0.0,
-      "range_low": 2765.25,
+      "range_low": 2795.5,
       "range_high": 4195.0
     },
     {
@@ -84492,8 +84492,8 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/桶",
-      "price": 80.38999938964844,
-      "volume": 101830.0,
+      "price": 80.63999938964844,
+      "volume": 192550.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -85756,15 +85756,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 80.38999938964844,
-          "volume": 101830.0
+          "close": 80.63999938964844,
+          "volume": 192550.0
         }
       ],
-      "change_1d": 2.616802588189926,
-      "change_20d": -3.447036599742237,
-      "change_60d": -12.77127148954319,
-      "volatility_20d": 39.48481130274962,
-      "range_percentile": 42.88721537061414,
+      "change_1d": 2.9359243799777612,
+      "change_20d": -3.1467723749215915,
+      "change_60d": -12.500004139211274,
+      "volatility_20d": 39.780296639658154,
+      "range_percentile": 43.32573494149716,
       "range_low": 55.939998626708984,
       "range_high": 112.94999694824219
     },
@@ -85774,8 +85774,8 @@
       "category": "能源",
       "market": "ICE",
       "unit": "美元/桶",
-      "price": 86.81999969482422,
-      "volume": 18318.0,
+      "price": 87.43000030517578,
+      "volume": 30412.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -87038,15 +87038,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 86.81999969482422,
-          "volume": 18318.0
+          "close": 87.43000030517578,
+          "volume": 30412.0
         }
       ],
-      "change_1d": 0.7426309902321959,
-      "change_20d": -5.5791162845884585,
-      "change_60d": -15.774157787540755,
-      "volatility_20d": 35.16181336877423,
-      "range_percentile": 46.2587357025246,
+      "change_1d": 1.4504525360566012,
+      "change_20d": -4.915711574858095,
+      "change_60d": -15.182383826039148,
+      "volatility_20d": 35.50023818319938,
+      "range_percentile": 47.29845042791971,
       "range_low": 59.68000030517578,
       "range_high": 118.3499984741211
     },
@@ -87056,8 +87056,8 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/MMBtu",
-      "price": 3.634999990463257,
-      "volume": 79944.0,
+      "price": 3.6389999389648438,
+      "volume": 171507.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -88320,15 +88320,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3.634999990463257,
-          "volume": 79944.0
+          "close": 3.6389999389648438,
+          "volume": 171507.0
         }
       ],
-      "change_1d": -6.72312237419137,
-      "change_20d": 7.799525892066939,
-      "change_60d": 20.244789552423725,
-      "volatility_20d": 64.32106557801974,
-      "range_percentile": 22.523799481332144,
+      "change_1d": -6.620480638876125,
+      "change_20d": 7.918148327608909,
+      "change_60d": 20.37710673730839,
+      "volatility_20d": 64.17750051468394,
+      "range_percentile": 22.60481930049815,
       "range_low": 2.5230000019073486,
       "range_high": 7.460000038146973
     },
@@ -88338,8 +88338,8 @@
       "category": "能源",
       "market": "NYMEX",
       "unit": "美元/加仑",
-      "price": 3.3359999656677246,
-      "volume": 15878.0,
+      "price": 3.3471999168395996,
+      "volume": 46408.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -89602,15 +89602,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3.3359999656677246,
-          "volume": 15878.0
+          "close": 3.3471999168395996,
+          "volume": 46408.0
         }
       ],
-      "change_1d": 2.9089685529734233,
-      "change_20d": -16.01842958846371,
-      "change_60d": -30.156605323616624,
-      "volatility_20d": 38.25610578556747,
-      "range_percentile": 39.91201876405413,
+      "change_1d": 3.254464786427569,
+      "change_20d": -15.736478300206336,
+      "change_60d": -29.922120126343277,
+      "volatility_20d": 38.69879063804049,
+      "range_percentile": 40.26143850161295,
       "range_low": 2.0566999912261963,
       "range_high": 5.26200008392334
     },
@@ -89620,8 +89620,8 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 438.25,
-      "volume": 44589.0,
+      "price": 441.0,
+      "volume": 147423.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -90884,15 +90884,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 438.25,
-          "volume": 44589.0
+          "close": 441.0,
+          "volume": 147423.0
         }
       ],
-      "change_1d": 0.11422044545974508,
-      "change_20d": 0.6314580941446657,
-      "change_60d": -17.155009451795845,
-      "volatility_20d": 22.10808756344545,
-      "range_percentile": 25.70921985815603,
+      "change_1d": 0.7424328954882986,
+      "change_20d": 1.2629161882893314,
+      "change_60d": -16.635160680529303,
+      "volatility_20d": 22.240721618558293,
+      "range_percentile": 27.659574468085108,
       "range_low": 402.0,
       "range_high": 543.0
     },
@@ -90902,8 +90902,8 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 542.0,
-      "volume": 29124.0,
+      "price": 551.25,
+      "volume": 71159.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -92166,15 +92166,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 542.0,
-          "volume": 29124.0
+          "close": 551.25,
+          "volume": 71159.0
         }
       ],
-      "change_1d": -0.7780320366132742,
-      "change_20d": -4.912280701754391,
-      "change_60d": -23.500352858151018,
-      "volatility_20d": 28.927966028694108,
-      "range_percentile": 13.7104506232023,
+      "change_1d": 0.9153318077803174,
+      "change_20d": -3.289473684210531,
+      "change_60d": -22.194777699364852,
+      "volatility_20d": 29.120298701456427,
+      "range_percentile": 17.25790987535954,
       "range_low": 506.25,
       "range_high": 767.0
     },
@@ -92184,8 +92184,8 @@
       "category": "谷物",
       "market": "CBOT",
       "unit": "美分/蒲式耳",
-      "price": 1243.25,
-      "volume": 41420.0,
+      "price": 1257.5,
+      "volume": 129289.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -93448,15 +93448,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1243.25,
-          "volume": 41420.0
+          "close": 1257.5,
+          "volume": 129289.0
         }
       ],
-      "change_1d": 0.10064412238324216,
-      "change_20d": 2.1779330182864154,
-      "change_60d": -5.671471927162363,
-      "volatility_20d": 11.663652952111724,
-      "range_percentile": 72.19031993437244,
+      "change_1d": 1.2479871175523405,
+      "change_20d": 3.3490856790630685,
+      "change_60d": -4.590288315629742,
+      "volatility_20d": 12.309090684841474,
+      "range_percentile": 76.86628383921247,
       "range_low": 1023.25,
       "range_high": 1328.0
     },
@@ -93466,8 +93466,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 277.20001220703125,
-      "volume": 9449.0,
+      "price": 282.6000061035156,
+      "volume": 18669.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -94730,15 +94730,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 277.20001220703125,
-          "volume": 9449.0
+          "close": 282.6000061035156,
+          "volume": 18669.0
         }
       ],
-      "change_1d": -1.3523088231205516,
-      "change_20d": -1.3347570162184685,
-      "change_60d": 0.47119185911785877,
-      "volatility_20d": 24.463053308809908,
-      "range_percentile": 24.596937989702976,
+      "change_1d": 0.5693971898632189,
+      "change_20d": 0.5872909146800387,
+      "change_60d": 2.4284205709497186,
+      "volatility_20d": 24.079727791792298,
+      "range_percentile": 28.646427040564003,
       "range_low": 244.39999389648438,
       "range_high": 377.75
     },
@@ -94748,8 +94748,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 17.59000015258789,
-      "volume": 27046.0,
+      "price": 17.860000610351562,
+      "volume": 51467.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -96012,15 +96012,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 17.59000015258789,
-          "volume": 27046.0
+          "close": 17.860000610351562,
+          "volume": 51467.0
         }
       ],
-      "change_1d": 0.22792545450869284,
-      "change_20d": -2.4944608653103217,
-      "change_60d": -0.9014075910541375,
-      "volatility_20d": 30.951673220784464,
-      "range_percentile": 54.7314631963973,
+      "change_1d": 1.7663896681908708,
+      "change_20d": -0.9977843461241309,
+      "change_60d": 0.6197217484595008,
+      "volatility_20d": 31.612159011417027,
+      "range_percentile": 58.18415502795595,
       "range_low": 13.3100004196167,
       "range_high": 21.1299991607666
     },
@@ -96030,8 +96030,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美分/磅",
-      "price": 88.9000015258789,
-      "volume": 16767.0,
+      "price": 89.73999786376953,
+      "volume": 29561.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -97294,15 +97294,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 88.9000015258789,
-          "volume": 16767.0
+          "close": 89.73999786376953,
+          "volume": 29561.0
         }
       ],
-      "change_1d": -0.5370281296587343,
-      "change_20d": 18.580765744110693,
-      "change_60d": 12.65998910169419,
-      "volatility_20d": 26.459717856957237,
-      "range_percentile": 88.86052318947675,
+      "change_1d": 0.40277536519817136,
+      "change_20d": 19.701209020372335,
+      "change_60d": 13.724488276586477,
+      "volatility_20d": 26.026545720451665,
+      "range_percentile": 91.54164796149895,
       "range_low": 61.060001373291016,
       "range_high": 92.38999938964844
     },
@@ -97312,8 +97312,8 @@
       "category": "软商品",
       "market": "ICE",
       "unit": "美元/吨",
-      "price": 5355.0,
-      "volume": 13894.0,
+      "price": 5420.0,
+      "volume": 24445.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -98576,15 +98576,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 5355.0,
-          "volume": 13894.0
+          "close": 5420.0,
+          "volume": 24445.0
         }
       ],
-      "change_1d": 3.0798845043310985,
-      "change_20d": 10.480709717350933,
-      "change_60d": -3.1295224312590464,
-      "volatility_20d": 38.87654455890971,
-      "range_percentile": 66.38110072689511,
+      "change_1d": 4.331087584215587,
+      "change_20d": 11.821745409531669,
+      "change_60d": -1.953690303907385,
+      "volatility_20d": 40.13140500696072,
+      "range_percentile": 68.06853582554517,
       "range_low": 2798.0,
       "range_high": 6650.0
     },
@@ -98594,8 +98594,8 @@
       "category": "畜牧",
       "market": "CME",
       "unit": "美分/磅",
-      "price": 215.3249969482422,
-      "volume": 129.0,
+      "price": 219.3000030517578,
+      "volume": 22259.0,
       "as_of": "2026-12-17",
       "source": "Yahoo Finance公开日线",
       "source_type": "公开行情",
@@ -99858,15 +99858,15 @@
         },
         {
           "date": "2026-12-17",
-          "close": 215.3249969482422,
-          "volume": 129.0
+          "close": 219.3000030517578,
+          "volume": 22259.0
         }
       ],
-      "change_1d": 0.02322752441086262,
-      "change_20d": -2.024796756603786,
-      "change_60d": -2.5347996044629117,
-      "volatility_20d": 12.353170305748463,
-      "range_percentile": 10.662512569545166,
+      "change_1d": 1.8697058503733377,
+      "change_20d": -0.21612597334448314,
+      "change_60d": -0.7355437264017106,
+      "volatility_20d": 14.11057715581325,
+      "range_percentile": 18.892338350831444,
       "range_low": 210.1750030517578,
       "range_high": 258.4750061035156
     },
@@ -107112,7 +107112,7 @@
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-17T15:15:23Z"
+      "verified_at": "2026-12-17T20:41:24Z"
     },
     {
       "provider": "OpenAI",
@@ -107124,7 +107124,7 @@
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-17T15:15:23Z"
+      "verified_at": "2026-12-17T20:41:24Z"
     },
     {
       "provider": "OpenAI",
@@ -107136,7 +107136,7 @@
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-17T15:15:23Z"
+      "verified_at": "2026-12-17T20:41:24Z"
     },
     {
       "provider": "Anthropic",
@@ -107148,7 +107148,7 @@
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:25Z"
     },
     {
       "provider": "Anthropic",
@@ -107160,7 +107160,7 @@
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:25Z"
     },
     {
       "provider": "Anthropic",
@@ -107172,7 +107172,7 @@
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:25Z"
     },
     {
       "provider": "Anthropic",
@@ -107184,7 +107184,7 @@
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:25Z"
     },
     {
       "provider": "Google",
@@ -107208,7 +107208,7 @@
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:26Z"
     },
     {
       "provider": "Google",
@@ -107220,7 +107220,7 @@
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:25Z"
+      "verified_at": "2026-12-17T20:41:26Z"
     },
     {
       "provider": "xAI",
@@ -107232,7 +107232,7 @@
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-17T15:15:26Z"
+      "verified_at": "2026-12-17T20:41:27Z"
     },
     {
       "provider": "xAI",
@@ -107325,128 +107325,128 @@
       "group": "GPU / HBM",
       "constituents": "NVDA · AMD · MU · AVGO",
       "leaders": "NVDA · AMD · AVGO",
-      "change": 6.337,
+      "change": 8.507,
       "breadth": 100.0,
-      "relative_volume": 0.27,
+      "relative_volume": 0.79,
       "valuation_pe": 55.4,
-      "turnover_usd": 31104537118,
+      "turnover_usd": 90592574162,
       "strength": 88,
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "上游",
       "group": "晶圆 / 设备",
       "constituents": "TSM · ASML · AMAT · LRCX",
-      "leaders": "LRCX · AMAT · TSM",
-      "change": 5.881,
+      "leaders": "TSM · LRCX · AMAT",
+      "change": 6.148,
       "breadth": 100.0,
-      "relative_volume": 0.2,
+      "relative_volume": 0.64,
       "valuation_pe": 21.3,
-      "turnover_usd": 2851184054,
+      "turnover_usd": 8836985766,
       "strength": 86,
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "中游",
       "group": "云与算力平台",
       "constituents": "MSFT · GOOGL · AMZN · ORCL",
-      "leaders": "ORCL · GOOGL · AMZN",
-      "change": 4.396,
+      "leaders": "ORCL · GOOGL · MSFT",
+      "change": 4.862,
       "breadth": 100.0,
-      "relative_volume": 0.21,
+      "relative_volume": 0.72,
       "valuation_pe": 20.0,
-      "turnover_usd": 7872459201,
-      "strength": 81,
+      "turnover_usd": 26799302206,
+      "strength": 79,
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "中游",
       "group": "电力 / 电网",
       "constituents": "CEG · ETN · PWR",
-      "leaders": "PWR · ETN · CEG",
-      "change": 5.231,
+      "leaders": "PWR · CEG · ETN",
+      "change": 6.035,
       "breadth": 100.0,
-      "relative_volume": 0.17,
+      "relative_volume": 0.77,
       "valuation_pe": null,
-      "turnover_usd": 501446633,
-      "strength": 84,
+      "turnover_usd": 2342718415,
+      "strength": 87,
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "中游",
       "group": "液冷 / 热管理",
       "constituents": "VRT · MOD",
       "leaders": "VRT · MOD",
-      "change": 3.53,
+      "change": 2.597,
       "breadth": 100.0,
-      "relative_volume": 0.17,
+      "relative_volume": 0.55,
       "valuation_pe": null,
-      "turnover_usd": 408371746,
-      "strength": 78,
+      "turnover_usd": 1296235345,
+      "strength": 63,
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "下游",
       "group": "应用 / SaaS",
       "constituents": "PLTR · CRM · NOW",
       "leaders": "PLTR · NOW · CRM",
-      "change": 2.177,
+      "change": 4.021,
       "breadth": 100.0,
-      "relative_volume": 0.15,
+      "relative_volume": 0.74,
       "valuation_pe": 119.6,
-      "turnover_usd": 1054691922,
-      "strength": 74,
+      "turnover_usd": 4989422218,
+      "strength": 75,
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "下游",
       "group": "机器人",
       "constituents": "BOTZ · ISRG",
       "leaders": "BOTZ · ISRG",
-      "change": 1.016,
-      "breadth": 50.0,
-      "relative_volume": 0.15,
+      "change": 2.279,
+      "breadth": 100.0,
+      "relative_volume": 0.61,
       "valuation_pe": null,
-      "turnover_usd": 121206399,
+      "turnover_usd": 546312619,
       "strength": 62,
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     },
     {
       "segment": "材料",
       "group": "铜 / 稀土材料",
       "constituents": "FCX · SCCO · MP",
-      "leaders": "MP · SCCO · FCX",
-      "change": 3.908,
+      "leaders": "FCX · SCCO · MP",
+      "change": 3.471,
       "breadth": 100.0,
-      "relative_volume": 0.19,
+      "relative_volume": 1.02,
       "valuation_pe": null,
-      "turnover_usd": 203903226,
-      "strength": 79,
+      "turnover_usd": 1044766065,
+      "strength": 75,
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-17T15:15:22Z"
+      "as_of": "2026-12-17T20:41:24Z"
     }
   ],
   "event_calendar": [
@@ -107699,8 +107699,8 @@
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-17T15:15:38Z",
-  "generated_at": "2026-12-17T15:15:38Z",
+  "pricing_generated_at": "2026-12-17T20:41:29Z",
+  "generated_at": "2026-12-17T20:41:29Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -107709,138 +107709,138 @@
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:17Z",
-      "latency_ms": 8399
+      "updated_at": "2026-12-17T20:39:41Z",
+      "latency_ms": 9604
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:18Z",
-      "latency_ms": 425
+      "updated_at": "2026-12-17T20:39:42Z",
+      "latency_ms": 610
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:18Z",
+      "updated_at": "2026-12-17T20:39:42Z",
       "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:28Z",
-      "latency_ms": 9454
+      "updated_at": "2026-12-17T20:39:52Z",
+      "latency_ms": 9722
     },
     {
       "key": "eia_energy",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:28Z",
-      "latency_ms": 444
+      "updated_at": "2026-12-17T20:39:53Z",
+      "latency_ms": 418
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:29Z",
+      "updated_at": "2026-12-17T20:39:53Z",
       "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 15/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:29Z",
-      "latency_ms": 567
+      "updated_at": "2026-12-17T20:39:54Z",
+      "latency_ms": 432
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:45Z",
-      "latency_ms": 15255
+      "updated_at": "2026-12-17T20:40:09Z",
+      "latency_ms": 15329
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-17T15:14:45Z",
-      "latency_ms": 59
+      "updated_at": "2026-12-17T20:40:09Z",
+      "latency_ms": 130
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:00Z",
-      "latency_ms": 14157,
+      "updated_at": "2026-12-17T20:40:27Z",
+      "latency_ms": 17529,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:00Z",
-      "latency_ms": 321
+      "updated_at": "2026-12-17T20:40:28Z",
+      "latency_ms": 453
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:01Z",
-      "latency_ms": 258
+      "updated_at": "2026-12-17T20:40:29Z",
+      "latency_ms": 347
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:02Z",
-      "latency_ms": 1163
+      "updated_at": "2026-12-17T20:40:30Z",
+      "latency_ms": 716
     },
     {
       "key": "gdelt_news",
-      "status": "online",
-      "updated_at": "2026-12-17T15:15:22Z",
-      "latency_ms": 19223
+      "status": "cached",
+      "updated_at": "2026-12-17T15:15:38Z",
+      "message": "ValueError"
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-17T06:18:46Z",
+      "updated_at": "2026-12-17T15:15:38Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-17T15:15:23Z",
+      "updated_at": "2026-12-17T20:41:24Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-17T15:15:23Z",
+      "updated_at": "2026-12-17T20:41:24Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:25Z",
-      "latency_ms": 1688,
+      "updated_at": "2026-12-17T20:41:25Z",
+      "latency_ms": 625,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:25Z",
-      "latency_ms": 582,
+      "updated_at": "2026-12-17T20:41:26Z",
+      "latency_ms": 491,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-17T15:15:26Z",
-      "latency_ms": 240,
+      "updated_at": "2026-12-17T20:41:27Z",
+      "latency_ms": 1013,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-17T15:15:26Z",
+      "updated_at": "2026-12-17T20:41:28Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-17T15:15:38Z",
+      "updated_at": "2026-12-17T20:41:29Z",
       "message": "ValueError"
     }
   ]
