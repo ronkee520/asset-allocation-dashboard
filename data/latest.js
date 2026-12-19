@@ -496,7 +496,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-19T14:26:30Z",
+  "valuation_generated_at": "2026-12-19T19:55:15Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,8 +671,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.71279,
-      "change_pct": 0.047692929,
+      "price": 6.71272,
+      "change_pct": 0.046649646,
       "previous_close": 6.70959,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -680,8 +680,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.06688,
-      "change_pct": -0.15348332,
+      "price": 1.06681,
+      "change_pct": -0.16003444,
       "previous_close": 1.06852,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -689,8 +689,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 161.79582,
-      "change_pct": 0.079830882,
+      "price": 161.78882,
+      "change_pct": 0.075500987,
       "previous_close": 161.66676,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -105537,102 +105537,102 @@ window.__ASSET_DASHBOARD_DATA__ = {
   "gdelt_news": [
     {
       "theme": "AI",
-      "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
-      "source": "kitco.com",
-      "published_at": "20261216T21150",
-      "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "source": "ghanamma.com",
+      "published_at": "20261219T01000",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "半导体",
-      "title": "UBS forecast sees gold back above $5 , 500 / oz in 2027 if AI bet fails and economy falters",
-      "source": "kitco.com",
-      "published_at": "20261216T21150",
-      "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "source": "channelnewsasia.com",
+      "published_at": "20261219T01000",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
+      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "能源",
-      "title": "楊金龍駁9月誤判 ！ 認央行 「 預防性 」 升半碼 利率逐季看 | ETtoday財經雲",
-      "source": "finance.ettoday.net",
-      "published_at": "20261217T10000",
-      "url": "https://finance.ettoday.net/news/3290601",
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal , sources say",
+      "source": "bworldonline.com",
+      "published_at": "20261219T01000",
+      "url": "http://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“楊金龍駁9月誤判 ！ 認央行 「 預防性 」 升半碼 利率逐季看 | ETtoday財經雲”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "贵金属",
-      "title": "Milano viaggia molto alto insieme al Vecchio Continente in attesa della BCE",
-      "source": "teleborsa.it",
-      "published_at": "20261217T10000",
-      "url": "https://www.teleborsa.it/News/2026/12/17/milano-viaggia-molto-alto-insieme-al-vecchio-continente-in-attesa-della-bce-19.html",
+      "title": "凌晨 ， 科技股全线大涨 ！ 万亿AI巨头 ， 连续飙升",
+      "source": "finance.sina.com.cn",
+      "published_at": "20261219T01000",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermpr0918541.shtml",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“Milano viaggia molto alto insieme al Vecchio Continente in attesa della ”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "央行",
-      "title": "央行升息又鬆綁 ！ 房仲 ： 換屋族有福了 這兩族群受衝擊 | 金融要聞 | 產經",
-      "source": "udn.com",
-      "published_at": "20261217T10000",
-      "url": "https://udn.com/news/story/7239/9946676",
+      "title": "凌晨 ， 科技股全线大涨 ！ 万亿AI巨头 ， 连续飙升 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "published_at": "20261219T01000",
+      "url": "https://finance.eastmoney.com/a/202612193959693662.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“央行升息又鬆綁 ！ 房仲 ： 換屋族有福了 這兩族群受衝擊 | 金融要聞 | 產經”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "ETF",
-      "title": "Ανάκαμψη στις ευρωπαϊκές αγορές ενόψει ΕΚΤ και ΒοΕ - Στο +1 , 2 % ο DAX , στα 88 δολ . το Brent",
-      "source": "bankingnews.gr",
-      "published_at": "20261217T10000",
-      "url": "https://www.bankingnews.gr/diethni/articles/917631/anakampse-stis-europaikes-agores-enopsei-ekt-kai-boe-sto-1-2-o-dax-sta-88-dol-to-brent%20title=",
+      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
+      "source": "diariovasco.com",
+      "published_at": "20261219T08300",
+      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“Ανάκαμψη στις ευρωπαϊκές αγορές ενόψει ΕΚΤ και ΒοΕ - Στο +1 , 2 % ο DAX ”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "该报道聚焦“El Banco de España mejora su previsión de inflación , pero empeora la de”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "通胀",
-      "title": "台央行升息半碼 房市管制4大鬆綁 | 中央銀行 | 選擇性信用管制",
-      "source": "ntdtv.com",
-      "published_at": "20261217T10000",
-      "url": "https://www.ntdtv.com/b5/2026/12/17/a104159921.html",
+      "title": "房市明年怎麼走 ？ 五大巨頭齊聲 「 看個案 」 台中供給壓力浮現 - 地產天下",
+      "source": "estate.ltn.com.tw",
+      "published_at": "20261219T01000",
+      "url": "https://estate.ltn.com.tw/article/29722",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“台央行升息半碼 房市管制4大鬆綁 | 中央銀行 | 選擇性信用管制”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "该报道聚焦“房市明年怎麼走 ？ 五大巨頭齊聲 「 看個案 」 台中供給壓力浮現 - 地產天下”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "商品",
-      "title": "央行睽違10季升息半碼 ！ 牽動民眾荷包4大影響一次看 | ETtoday財經雲",
-      "source": "finance.ettoday.net",
-      "published_at": "20261217T10000",
-      "url": "https://finance.ettoday.net/news/3290591",
+      "title": "Banka qendrore e Norvegjisë mban normën e interesit në 4 . 5 për qind dhe paralajmëron se mund ta rrisë sërish",
+      "source": "24-ore.com",
+      "published_at": "20261219T01000",
+      "url": "https://24-ore.com/banka-qendrore-e-norvegjise-mban-normen-e-interesit-ne-4-5-per-qind-dhe-paralajmeron-se-mund-ta-rrise-serish/",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“央行睽違10季升息半碼 ！ 牽動民眾荷包4大影響一次看 | ETtoday財經雲”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "该报道聚焦“Banka qendrore e Norvegjisë mban normën e interesit në 4 . 5 për qind dh”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "汇率",
-      "title": "Rupee holds firm as $1 . 2b lands in SBP",
-      "source": "tribune.com.pk",
-      "published_at": "20261217T10000",
-      "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+      "title": "Tỉ giá USD hôm nay 19 / 12 / 2026 : Đồng USD tăng tuần thứ 8 liên tiếp",
+      "source": "baovanhoa.vn",
+      "published_at": "20261219T01000",
+      "url": "https://baovanhoa.vn/ti-gia-usd-hom-nay-19-12-2026-dong-usd-tang-tuan-thu-8-lien-tiep.html",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“Rupee holds firm as $1 . 2b lands in SBP”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_zh": "该报道聚焦“Tỉ giá USD hôm nay 19 / 12 / 2026 : Đồng USD tăng tuần thứ 8 liên tiếp”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     },
     {
       "theme": "宏观",
-      "title": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
-      "source": "express.co.uk",
-      "published_at": "20261217T10000",
-      "url": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+      "title": "Phenom Resources Corp .: Phenom Extends Marketing Services Agreements with The Market Link and Kalkine Media",
+      "source": "finanznachrichten.de",
+      "published_at": "20261219T01000",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70429898-phenom-resources-corp-phenom-extends-marketing-services-agreements-with-the-market-link-and-kalkine-media-296.htm",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道关注美联储和利率路径，政策预期变化将影响美债收益率、美元、黄金及成长股估值。",
+      "summary_zh": "报道反映权益市场或个股线索，需结合估值、盈利趋势和宏观环境判断其对整体风险偏好的影响。",
       "summary_method": "本地资产配置规则"
     }
   ],
@@ -105745,7 +105745,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T14:26:30Z"
+      "verified_at": "2026-12-19T19:55:15Z"
     },
     {
       "provider": "OpenAI",
@@ -105757,7 +105757,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T14:26:30Z"
+      "verified_at": "2026-12-19T19:55:15Z"
     },
     {
       "provider": "OpenAI",
@@ -105769,7 +105769,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T14:26:30Z"
+      "verified_at": "2026-12-19T19:55:15Z"
     },
     {
       "provider": "Anthropic",
@@ -105781,7 +105781,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:31Z"
+      "verified_at": "2026-12-19T19:55:16Z"
     },
     {
       "provider": "Anthropic",
@@ -105793,7 +105793,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:31Z"
+      "verified_at": "2026-12-19T19:55:16Z"
     },
     {
       "provider": "Anthropic",
@@ -105805,7 +105805,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:31Z"
+      "verified_at": "2026-12-19T19:55:16Z"
     },
     {
       "provider": "Anthropic",
@@ -105817,7 +105817,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:31Z"
+      "verified_at": "2026-12-19T19:55:16Z"
     },
     {
       "provider": "Google",
@@ -105841,7 +105841,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:32Z"
+      "verified_at": "2026-12-19T19:55:17Z"
     },
     {
       "provider": "Google",
@@ -105853,7 +105853,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:32Z"
+      "verified_at": "2026-12-19T19:55:17Z"
     },
     {
       "provider": "xAI",
@@ -105865,7 +105865,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T14:26:33Z"
+      "verified_at": "2026-12-19T19:55:18Z"
     },
     {
       "provider": "xAI",
@@ -105967,7 +105967,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "上游",
@@ -105983,7 +105983,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "中游",
@@ -105999,7 +105999,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "中游",
@@ -106015,7 +106015,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "中游",
@@ -106031,7 +106031,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "下游",
@@ -106047,7 +106047,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "下游",
@@ -106063,7 +106063,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     },
     {
       "segment": "材料",
@@ -106079,7 +106079,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T14:26:30Z"
+      "as_of": "2026-12-19T19:55:15Z"
     }
   ],
   "event_calendar": [
@@ -106333,8 +106333,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-19T14:26:34Z",
-  "generated_at": "2026-12-19T14:26:34Z",
+  "pricing_generated_at": "2026-12-19T19:55:20Z",
+  "generated_at": "2026-12-19T19:55:20Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -106343,138 +106343,138 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-19T14:24:57Z",
-      "latency_ms": 11138
+      "updated_at": "2026-12-19T19:54:14Z",
+      "latency_ms": 9715
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-19T14:24:58Z",
-      "latency_ms": 289
+      "updated_at": "2026-12-19T19:54:16Z",
+      "latency_ms": 1024
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-19T14:24:58Z",
+      "updated_at": "2026-12-19T19:54:16Z",
       "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:08Z",
-      "latency_ms": 8980
+      "updated_at": "2026-12-19T19:54:25Z",
+      "latency_ms": 9352
     },
     {
       "key": "eia_energy",
       "status": "cached",
-      "updated_at": "2026-12-19T05:34:09Z",
+      "updated_at": "2026-12-19T14:26:34Z",
       "message": "HTTPError"
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:08Z",
+      "updated_at": "2026-12-19T19:54:26Z",
       "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 12/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:09Z",
-      "latency_ms": 413
+      "updated_at": "2026-12-19T19:54:27Z",
+      "latency_ms": 438
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:24Z",
-      "latency_ms": 14704
+      "updated_at": "2026-12-19T19:54:42Z",
+      "latency_ms": 15038
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:24Z",
-      "latency_ms": 73
+      "updated_at": "2026-12-19T19:54:43Z",
+      "latency_ms": 147
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:39Z",
-      "latency_ms": 15137,
+      "updated_at": "2026-12-19T19:54:59Z",
+      "latency_ms": 15787,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:40Z",
-      "latency_ms": 328
+      "updated_at": "2026-12-19T19:54:59Z",
+      "latency_ms": 438
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:41Z",
-      "latency_ms": 315
+      "updated_at": "2026-12-19T19:55:00Z",
+      "latency_ms": 446
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-19T14:25:41Z",
-      "latency_ms": 574
+      "updated_at": "2026-12-19T19:55:01Z",
+      "latency_ms": 670
     },
     {
       "key": "gdelt_news",
-      "status": "cached",
-      "updated_at": "2026-12-19T05:34:09Z",
-      "message": "ValueError"
+      "status": "online",
+      "updated_at": "2026-12-19T19:55:14Z",
+      "latency_ms": 12624
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-19T05:34:09Z",
+      "updated_at": "2026-12-19T14:26:34Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-19T14:26:30Z",
+      "updated_at": "2026-12-19T19:55:15Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-19T14:26:30Z",
+      "updated_at": "2026-12-19T19:55:15Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-19T14:26:31Z",
+      "updated_at": "2026-12-19T19:55:16Z",
       "latency_ms": 321,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-19T14:26:32Z",
-      "latency_ms": 735,
+      "updated_at": "2026-12-19T19:55:17Z",
+      "latency_ms": 1017,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-19T14:26:33Z",
-      "latency_ms": 828,
+      "updated_at": "2026-12-19T19:55:18Z",
+      "latency_ms": 1033,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-19T14:26:33Z",
+      "updated_at": "2026-12-19T19:55:19Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-19T14:26:34Z",
+      "updated_at": "2026-12-19T19:55:20Z",
       "message": "ValueError"
     }
   ]
