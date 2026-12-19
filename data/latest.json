@@ -8,8 +8,8 @@
       "volume": 99914002.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 742.9292,
-      "price_avg_200": 735.6542,
+      "price_avg_50": 741.9984,
+      "price_avg_200": 735.8845,
       "market_cap": 750360424111.0,
       "exchange": "AMEX",
       "source": "FMP",
@@ -23,8 +23,8 @@
       "volume": 145365100.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 345.5456,
-      "price_avg_200": 310.26135,
+      "price_avg_50": 345.4924,
+      "price_avg_200": 310.6487,
       "market_cap": 4908395872000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
@@ -38,9 +38,9 @@
       "volume": 375444553.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 175.9236,
-      "price_avg_200": 199.14046,
-      "market_cap": 3389280034599.0005,
+      "price_avg_50": 174.1384,
+      "price_avg_200": 198.92986,
+      "market_cap": 3389280000000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA"
@@ -53,8 +53,8 @@
       "volume": 62141773.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 503.241,
-      "price_avg_200": 449.1856,
+      "price_avg_50": 501.8318,
+      "price_avg_200": 449.39294,
       "market_cap": 3357751808500.0,
       "exchange": "NASDAQ",
       "source": "FMP",
@@ -68,9 +68,9 @@
       "volume": 57428400.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 298.8074,
-      "price_avg_200": 334.2812,
-      "market_cap": 3431171376292.0,
+      "price_avg_50": 297.4914,
+      "price_avg_200": 334.18924,
+      "market_cap": 3429161904580.9995,
       "exchange": "NASDAQ",
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL"
@@ -83,8 +83,8 @@
       "volume": 89533887.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 256.3862,
-      "price_avg_200": 249.48006,
+      "price_avg_50": 256.5926,
+      "price_avg_200": 249.70724,
       "market_cap": 2858767378000.0,
       "exchange": "NASDAQ",
       "source": "FMP",
@@ -98,8 +98,8 @@
       "volume": 19636729.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 649.8688,
-      "price_avg_200": 627.80414,
+      "price_avg_50": 649.7002,
+      "price_avg_200": 628.0636,
       "market_cap": 1821219643112.0,
       "exchange": "NASDAQ",
       "source": "FMP",
@@ -113,8 +113,8 @@
       "volume": 13103203.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 385.4548,
-      "price_avg_200": 401.84775,
+      "price_avg_50": 383.3962,
+      "price_avg_200": 401.85376,
       "market_cap": 1841511588800.0,
       "exchange": "NYSE",
       "source": "FMP",
@@ -128,8 +128,8 @@
       "volume": 34842057.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 496.189,
-      "price_avg_200": 450.78036,
+      "price_avg_50": 494.0322,
+      "price_avg_200": 452.3473,
       "market_cap": 841103755600.0,
       "exchange": "NASDAQ",
       "source": "FMP",
@@ -143,8 +143,8 @@
       "volume": 14448550.0,
       "avg_volume": null,
       "pe": null,
-      "price_avg_50": 327.0166,
-      "price_avg_200": 325.6487,
+      "price_avg_50": 326.4728,
+      "price_avg_200": 325.7021,
       "market_cap": 807916230300.0,
       "exchange": "NYSE",
       "source": "FMP",
@@ -173,8 +173,8 @@
       "pe": 110.052,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMD",
-      "price_avg_50": 496.189,
-      "price_avg_200": 450.78036,
+      "price_avg_50": 494.0322,
+      "price_avg_200": 452.3473,
       "market_cap": 841103755600.0,
       "exchange": "NASDAQ"
     },
@@ -188,8 +188,8 @@
       "pe": 21.083,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/AMZN",
-      "price_avg_50": 256.3862,
-      "price_avg_200": 249.48006,
+      "price_avg_50": 256.5926,
+      "price_avg_200": 249.70724,
       "market_cap": 2858767378000.0,
       "exchange": "NASDAQ"
     },
@@ -280,9 +280,9 @@
       "pe": 14.569,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/GOOGL",
-      "price_avg_50": 298.8074,
-      "price_avg_200": 334.2812,
-      "market_cap": 3431171376292.0,
+      "price_avg_50": 297.4914,
+      "price_avg_200": 334.18924,
+      "market_cap": 3429161904580.9995,
       "exchange": "NASDAQ"
     },
     {
@@ -339,8 +339,8 @@
       "pe": 23.549,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/MSFT",
-      "price_avg_50": 503.241,
-      "price_avg_200": 449.1856,
+      "price_avg_50": 501.8318,
+      "price_avg_200": 449.39294,
       "market_cap": 3357751808500.0,
       "exchange": "NASDAQ"
     },
@@ -376,9 +376,9 @@
       "pe": 15.104,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/NVDA",
-      "price_avg_50": 175.9236,
-      "price_avg_200": 199.14046,
-      "market_cap": 3389280034599.0005,
+      "price_avg_50": 174.1384,
+      "price_avg_200": 198.92986,
+      "market_cap": 3389280000000.0,
       "exchange": "NASDAQ"
     },
     {
@@ -435,8 +435,8 @@
       "pe": 21.626,
       "source": "FMP",
       "url": "https://financialmodelingprep.com/financial-summary/TSM",
-      "price_avg_50": 385.4548,
-      "price_avg_200": 401.84775,
+      "price_avg_50": 383.3962,
+      "price_avg_200": 401.85376,
       "market_cap": 1841511588800.0,
       "exchange": "NYSE"
     },
@@ -496,7 +496,7 @@
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-19T05:34:05Z",
+  "valuation_generated_at": "2026-12-19T14:26:30Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,8 +671,8 @@
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.71274,
-      "change_pct": 0.046947727,
+      "price": 6.71279,
+      "change_pct": 0.047692929,
       "previous_close": 6.70959,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -680,8 +680,8 @@
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.06673,
-      "change_pct": -0.16752143,
+      "price": 1.06688,
+      "change_pct": -0.15348332,
       "previous_close": 1.06852,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -689,8 +689,8 @@
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 161.80198,
-      "change_pct": 0.083641189,
+      "price": 161.79582,
+      "change_pct": 0.079830882,
       "previous_close": 161.66676,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -102709,16 +102709,16 @@
       "region": "全球",
       "segment": "贵金属",
       "issuer": "State Street",
-      "as_of": "2026-12-17",
-      "nav": 335.36,
-      "shares_outstanding": 359700000,
-      "shares_change": -1200000.0,
-      "shares_change_pct": -0.3325020781379884,
-      "estimated_flow": -402432000.0,
-      "flow_5d": -1077112000.0,
-      "flow_20d": -2202363000.0,
-      "aum": 120628992000.0,
-      "flow_intensity": -0.3336113427856547,
+      "as_of": "2026-12-18",
+      "nav": 332.35,
+      "shares_outstanding": 364700000,
+      "shares_change": 5000000.0,
+      "shares_change_pct": 1.3900472616068946,
+      "estimated_flow": 1661750000.0,
+      "flow_5d": 652268000.0,
+      "flow_20d": 173135000.0,
+      "aum": 121208045000.00002,
+      "flow_intensity": 1.3709898546750752,
       "method": "发行商流通份额变化 × 当日NAV",
       "source": "基金发行商官网",
       "data_status": "online",
@@ -102726,11 +102726,6 @@
       "history_observations": 31,
       "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
       "history": [
-        {
-          "date": "2026-11-04",
-          "nav": 370.03,
-          "shares_outstanding": 364900000
-        },
         {
           "date": "2026-11-05",
           "nav": 376.91,
@@ -102880,6 +102875,11 @@
           "date": "2026-12-17",
           "nav": 335.36,
           "shares_outstanding": 359700000
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 332.35,
+          "shares_outstanding": 364700000
         }
       ]
     },
@@ -105745,7 +105745,7 @@
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:30Z"
     },
     {
       "provider": "OpenAI",
@@ -105757,7 +105757,7 @@
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:30Z"
     },
     {
       "provider": "OpenAI",
@@ -105769,7 +105769,7 @@
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:30Z"
     },
     {
       "provider": "Anthropic",
@@ -105781,7 +105781,7 @@
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:31Z"
     },
     {
       "provider": "Anthropic",
@@ -105793,7 +105793,7 @@
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:31Z"
     },
     {
       "provider": "Anthropic",
@@ -105805,7 +105805,7 @@
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:31Z"
     },
     {
       "provider": "Anthropic",
@@ -105817,7 +105817,7 @@
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:06Z"
+      "verified_at": "2026-12-19T14:26:31Z"
     },
     {
       "provider": "Google",
@@ -105841,7 +105841,7 @@
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:07Z"
+      "verified_at": "2026-12-19T14:26:32Z"
     },
     {
       "provider": "Google",
@@ -105853,7 +105853,7 @@
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:07Z"
+      "verified_at": "2026-12-19T14:26:32Z"
     },
     {
       "provider": "xAI",
@@ -105865,7 +105865,7 @@
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-19T05:34:08Z"
+      "verified_at": "2026-12-19T14:26:33Z"
     },
     {
       "provider": "xAI",
@@ -105967,7 +105967,7 @@
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "上游",
@@ -105983,7 +105983,7 @@
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "中游",
@@ -105999,7 +105999,7 @@
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "中游",
@@ -106015,7 +106015,7 @@
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "中游",
@@ -106031,7 +106031,7 @@
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "下游",
@@ -106047,7 +106047,7 @@
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "下游",
@@ -106063,7 +106063,7 @@
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     },
     {
       "segment": "材料",
@@ -106079,7 +106079,7 @@
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-19T05:34:05Z"
+      "as_of": "2026-12-19T14:26:30Z"
     }
   ],
   "event_calendar": [
@@ -106333,8 +106333,8 @@
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-19T05:34:09Z",
-  "generated_at": "2026-12-19T05:34:09Z",
+  "pricing_generated_at": "2026-12-19T14:26:34Z",
+  "generated_at": "2026-12-19T14:26:34Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -106343,138 +106343,138 @@
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-19T05:29:52Z",
-      "latency_ms": 7449
+      "updated_at": "2026-12-19T14:24:57Z",
+      "latency_ms": 11138
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-19T05:29:52Z",
-      "latency_ms": 327
+      "updated_at": "2026-12-19T14:24:58Z",
+      "latency_ms": 289
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-19T05:29:53Z",
-      "latency_ms": 382
+      "updated_at": "2026-12-19T14:24:58Z",
+      "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-19T05:30:05Z",
-      "latency_ms": 11371
+      "updated_at": "2026-12-19T14:25:08Z",
+      "latency_ms": 8980
     },
     {
       "key": "eia_energy",
       "status": "cached",
-      "updated_at": "2026-12-18T20:40:36Z",
+      "updated_at": "2026-12-19T05:34:09Z",
       "message": "HTTPError"
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-19T05:32:42Z",
-      "latency_ms": 156526,
+      "updated_at": "2026-12-19T14:25:08Z",
+      "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 12/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-19T05:32:43Z",
-      "latency_ms": 312
+      "updated_at": "2026-12-19T14:25:09Z",
+      "latency_ms": 413
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-19T05:32:56Z",
-      "latency_ms": 13061
+      "updated_at": "2026-12-19T14:25:24Z",
+      "latency_ms": 14704
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-19T05:32:56Z",
-      "latency_ms": 52
+      "updated_at": "2026-12-19T14:25:24Z",
+      "latency_ms": 73
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-19T05:33:11Z",
-      "latency_ms": 14169,
+      "updated_at": "2026-12-19T14:25:39Z",
+      "latency_ms": 15137,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "online",
-      "updated_at": "2026-12-19T05:33:11Z",
-      "latency_ms": 441
+      "updated_at": "2026-12-19T14:25:40Z",
+      "latency_ms": 328
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-19T05:33:12Z",
-      "latency_ms": 169
+      "updated_at": "2026-12-19T14:25:41Z",
+      "latency_ms": 315
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-19T05:33:13Z",
-      "latency_ms": 687
+      "updated_at": "2026-12-19T14:25:41Z",
+      "latency_ms": 574
     },
     {
       "key": "gdelt_news",
       "status": "cached",
-      "updated_at": "2026-12-18T20:40:36Z",
+      "updated_at": "2026-12-19T05:34:09Z",
       "message": "ValueError"
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-18T20:40:36Z",
+      "updated_at": "2026-12-19T05:34:09Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-19T05:34:06Z",
+      "updated_at": "2026-12-19T14:26:30Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-19T05:34:06Z",
+      "updated_at": "2026-12-19T14:26:30Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-19T05:34:06Z",
-      "latency_ms": 254,
+      "updated_at": "2026-12-19T14:26:31Z",
+      "latency_ms": 321,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-19T05:34:07Z",
-      "latency_ms": 508,
+      "updated_at": "2026-12-19T14:26:32Z",
+      "latency_ms": 735,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-19T05:34:08Z",
-      "latency_ms": 308,
+      "updated_at": "2026-12-19T14:26:33Z",
+      "latency_ms": 828,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-19T05:34:08Z",
+      "updated_at": "2026-12-19T14:26:33Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-19T05:34:09Z",
+      "updated_at": "2026-12-19T14:26:34Z",
       "message": "ValueError"
     }
   ]
