@@ -496,7 +496,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-26T00:22:13Z",
+  "valuation_generated_at": "2026-12-26T06:21:29Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,8 +671,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.68439,
-      "change_pct": 0.021697038,
+      "price": 6.68419,
+      "change_pct": 0.018704343,
       "previous_close": 6.68294,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -680,8 +680,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.06968,
-      "change_pct": -0.070998842,
+      "price": 1.07104,
+      "change_pct": 0.056051717,
       "previous_close": 1.07044,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -689,8 +689,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 162.11231,
-      "change_pct": 0.13192197,
+      "price": 161.97103,
+      "change_pct": 0.044657546,
       "previous_close": 161.89873,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
@@ -105745,7 +105745,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-26T00:22:13Z"
+      "verified_at": "2026-12-26T06:21:29Z"
     },
     {
       "provider": "OpenAI",
@@ -105757,7 +105757,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-26T00:22:13Z"
+      "verified_at": "2026-12-26T06:21:29Z"
     },
     {
       "provider": "OpenAI",
@@ -105769,7 +105769,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-26T00:22:13Z"
+      "verified_at": "2026-12-26T06:21:29Z"
     },
     {
       "provider": "Anthropic",
@@ -105781,7 +105781,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:14Z"
+      "verified_at": "2026-12-26T06:21:30Z"
     },
     {
       "provider": "Anthropic",
@@ -105793,7 +105793,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:14Z"
+      "verified_at": "2026-12-26T06:21:30Z"
     },
     {
       "provider": "Anthropic",
@@ -105805,7 +105805,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:14Z"
+      "verified_at": "2026-12-26T06:21:30Z"
     },
     {
       "provider": "Anthropic",
@@ -105817,7 +105817,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:14Z"
+      "verified_at": "2026-12-26T06:21:30Z"
     },
     {
       "provider": "Google",
@@ -105841,7 +105841,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:15Z"
+      "verified_at": "2026-12-26T06:21:31Z"
     },
     {
       "provider": "Google",
@@ -105853,7 +105853,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:15Z"
+      "verified_at": "2026-12-26T06:21:31Z"
     },
     {
       "provider": "xAI",
@@ -105865,7 +105865,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-26T00:22:15Z"
+      "verified_at": "2026-12-26T06:21:31Z"
     },
     {
       "provider": "xAI",
@@ -105967,7 +105967,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "上游",
@@ -105983,7 +105983,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "中游",
@@ -105999,7 +105999,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "中游",
@@ -106015,7 +106015,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "中游",
@@ -106031,7 +106031,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "下游",
@@ -106047,7 +106047,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "下游",
@@ -106063,7 +106063,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     },
     {
       "segment": "材料",
@@ -106079,7 +106079,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-26T00:22:13Z"
+      "as_of": "2026-12-26T06:21:29Z"
     }
   ],
   "event_calendar": [
@@ -106314,8 +106314,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-26T00:22:19Z",
-  "generated_at": "2026-12-26T00:22:19Z",
+  "pricing_generated_at": "2026-12-26T06:21:45Z",
+  "generated_at": "2026-12-26T06:21:45Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -106324,138 +106324,138 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-26T00:18:19Z",
-      "latency_ms": 9445
+      "updated_at": "2026-12-26T06:19:52Z",
+      "latency_ms": 11989
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-26T00:18:20Z",
-      "latency_ms": 830
+      "updated_at": "2026-12-26T06:19:52Z",
+      "latency_ms": 313
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-26T00:18:21Z",
-      "latency_ms": 1171
+      "updated_at": "2026-12-26T06:19:53Z",
+      "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-26T00:18:31Z",
-      "latency_ms": 9484
+      "updated_at": "2026-12-26T06:20:02Z",
+      "latency_ms": 9105
     },
     {
       "key": "eia_energy",
       "status": "cached",
-      "updated_at": "2026-12-25T18:54:52Z",
+      "updated_at": "2026-12-26T00:22:19Z",
       "message": "HTTPError"
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:09Z",
-      "latency_ms": 157467,
+      "updated_at": "2026-12-26T06:20:03Z",
+      "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 15/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:10Z",
-      "latency_ms": 348
+      "updated_at": "2026-12-26T06:20:03Z",
+      "latency_ms": 381
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:23Z",
-      "latency_ms": 13118
+      "updated_at": "2026-12-26T06:20:15Z",
+      "latency_ms": 11272
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:23Z",
-      "latency_ms": 100
+      "updated_at": "2026-12-26T06:20:15Z",
+      "latency_ms": 58
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:40Z",
-      "latency_ms": 16749,
+      "updated_at": "2026-12-26T06:20:31Z",
+      "latency_ms": 15382,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:41Z",
-      "latency_ms": 468
+      "updated_at": "2026-12-26T06:20:32Z",
+      "latency_ms": 553
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:42Z",
-      "latency_ms": 607
+      "updated_at": "2026-12-26T06:20:32Z",
+      "latency_ms": 77
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-26T00:21:43Z",
-      "latency_ms": 702
+      "updated_at": "2026-12-26T06:20:33Z",
+      "latency_ms": 594
     },
     {
       "key": "gdelt_news",
-      "status": "online",
-      "updated_at": "2026-12-26T00:22:12Z",
-      "latency_ms": 29136
+      "status": "cached",
+      "updated_at": "2026-12-26T00:22:19Z",
+      "message": "ValueError"
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-25T18:54:52Z",
+      "updated_at": "2026-12-26T00:22:19Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-26T00:22:13Z",
+      "updated_at": "2026-12-26T06:21:29Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-26T00:22:13Z",
+      "updated_at": "2026-12-26T06:21:29Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-26T00:22:14Z",
-      "latency_ms": 311,
+      "updated_at": "2026-12-26T06:21:30Z",
+      "latency_ms": 381,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-26T00:22:15Z",
-      "latency_ms": 506,
+      "updated_at": "2026-12-26T06:21:31Z",
+      "latency_ms": 755,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-26T00:22:15Z",
-      "latency_ms": 321,
+      "updated_at": "2026-12-26T06:21:31Z",
+      "latency_ms": 386,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-26T00:22:16Z",
+      "updated_at": "2026-12-26T06:21:32Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-26T00:22:18Z",
+      "updated_at": "2026-12-26T06:21:44Z",
       "message": "ValueError"
     }
   ]
