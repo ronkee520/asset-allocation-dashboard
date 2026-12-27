@@ -496,7 +496,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "source": "FMP ratios-ttm"
     }
   ],
-  "valuation_generated_at": "2026-12-27T15:30:29Z",
+  "valuation_generated_at": "2026-12-27T20:50:03Z",
   "fred_macro": [
     {
       "series_id": "DGS10",
@@ -671,27 +671,27 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "symbol": "USD/CNH",
       "name": "US Dollar / Chinese Yuan Offshore",
-      "price": 6.68118,
-      "change_pct": -0.049816666,
-      "previous_close": 6.68451,
+      "price": 6.68335,
+      "change_pct": -0.049800499,
+      "previous_close": 6.68668,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "EUR/USD",
       "name": "Euro / US Dollar",
-      "price": 1.07033,
-      "change_pct": -0.028020885,
-      "previous_close": 1.07063,
+      "price": 1.06903,
+      "change_pct": -0.032729245,
+      "previous_close": 1.06938,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     },
     {
       "symbol": "USD/JPY",
       "name": "US Dollar / Japanese Yen",
-      "price": 161.99173,
-      "change_pct": 0.0009198085,
-      "previous_close": 161.99024,
+      "price": 161.89764,
+      "change_pct": -0.022879594,
+      "previous_close": 161.93469,
       "source": "Twelve Data",
       "url": "https://twelvedata.com/"
     }
@@ -105472,6 +105472,16 @@ window.__ASSET_DASHBOARD_DATA__ = {
     },
     {
       "theme": "能源",
+      "title": "有色金属2027年投资展望 ： 紧缩尾声渐近 ， 供给端重掌定价权",
+      "source": "nbd.com.cn",
+      "published_at": "20261227T17150",
+      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683572.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "该报道聚焦“有色金属2027年投资展望 ： 紧缩尾声渐近 ， 供给端重掌定价权”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "贵金属",
       "title": "紧缩尾声渐近 ， 2027年有色金属供给端有望重掌定价权 _ 东方财富网",
       "source": "finance.eastmoney.com",
       "published_at": "20261227T14300",
@@ -105481,7 +105491,27 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "贵金属",
+      "theme": "央行",
+      "title": "紧缩尾声渐近 ， 2027年有色金属供给端有望重掌定价权",
+      "source": "nbd.com.cn",
+      "published_at": "20261227T17150",
+      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688506.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "该报道聚焦“紧缩尾声渐近 ， 2027年有色金属供给端有望重掌定价权”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "ETF",
+      "title": "Santa Claus rally hopes collide with chip export concerns . How were positioning our portfolio",
+      "source": "cnbc.com",
+      "published_at": "20261227T16000",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "通胀",
       "title": "下周外盘看点丨美联储公布最新会议纪要 ， 美国加拿大贸易战要升级 ？ ",
       "source": "yicai.com",
       "published_at": "20261227T03000",
@@ -105491,17 +105521,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "央行",
-      "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income",
-      "source": "aol.com",
-      "published_at": "20261227T12150",
-      "url": "https://www.aol.com/articles/top-3-dividend-etfs-2027-100401000.html",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "报道讨论ETF配置或资金动向，建议结合标的趋势、成交活跃度、份额变化和估算净申赎进一步判断。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "ETF",
+      "theme": "商品",
       "title": "K线之王 ： 大幅回撤收尾 ， 2027迎来窗口期 （ 转换 ）_ 名家点金 _ 黄金网 _ 中金在线",
       "source": "gold.cnfol.com",
       "published_at": "20261227T06450",
@@ -105511,43 +105531,23 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "summary_method": "本地资产配置规则"
     },
     {
-      "theme": "通胀",
+      "theme": "汇率",
+      "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income",
+      "source": "aol.com",
+      "published_at": "20261227T12150",
+      "url": "https://www.aol.com/articles/top-3-dividend-etfs-2027-100401000.html",
+      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
+      "summary_zh": "报道讨论ETF配置或资金动向，建议结合标的趋势、成交活跃度、份额变化和估算净申赎进一步判断。",
+      "summary_method": "本地资产配置规则"
+    },
+    {
+      "theme": "宏观",
       "title": "黄金周评 ： 金价逼近一个月低位 ！ 美联储  鹰爪  压顶 、 美债收益率破5 %， 2027年大反弹还有戏吗 ？_ 金市直播 _ 黄金网 _ 中金在线",
       "source": "gold.cnfol.com",
       "published_at": "20261227T06450",
       "url": "https://gold.cnfol.com/jinshizhibo/20261227/32455097.shtml",
       "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
       "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "商品",
-      "title": "黄金年内暴跌16 %！ 华尔街齐声唱多 ： 明年将迎新一轮飙升 _ 证券要闻 _ 财经 _ 中金在线",
-      "source": "news.cnfol.com",
-      "published_at": "20261227T07000",
-      "url": "https://news.cnfol.com/zhengquanyaowen/20261227/32455070.shtml",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻关注黄金及其驱动因素，后续重点观察美元、实际利率、央行政策预期和避险需求。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "汇率",
-      "title": "Prediction : Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
-      "source": "fool.com",
-      "published_at": "20261227T02000",
-      "url": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/?source=iedfolrf0000001",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "新闻涉及AI或半导体产业景气，需结合订单、资本开支、供需与估值，评估芯片、云计算及主题ETF影响。",
-      "summary_method": "本地资产配置规则"
-    },
-    {
-      "theme": "宏观",
-      "title": "  내년 엔비디아 HBM 점유율 , 50 % 아래로 … 삼성전자 · SK하이닉스 주도권 경쟁 격화",
-      "source": "biz.chosun.com",
-      "published_at": "20261227T04000",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/27/WRTAXPVFRBBD5DX5LO7MUB7FSA/",
-      "summary": "用于追踪跨资产价格波动背后的新闻叙事，点击可查看原文来源。",
-      "summary_zh": "该报道聚焦“내년 엔비디아 HBM 점유율 , 50 % 아래로 … 삼성전자 · SK하이닉스 주도권 경쟁 격화”，建议结合原文、行情变化及相关资产基本面判断其配置影响。",
       "summary_method": "本地资产配置规则"
     }
   ],
@@ -105660,7 +105660,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "旗舰推理、Agent与复杂研究",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-27T15:30:29Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "OpenAI",
@@ -105672,7 +105672,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "通用知识工作与投研自动化",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-27T15:30:29Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "OpenAI",
@@ -105684,7 +105684,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高频摘要、分类与批量处理",
       "url": "https://platform.openai.com/pricing",
       "price_status": "官方基准",
-      "verified_at": "2026-12-27T15:30:29Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "Anthropic",
@@ -105696,7 +105696,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高难度研究与长文档",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:30Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "Anthropic",
@@ -105708,7 +105708,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "复杂推理、多Agent与专业研究",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:30Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "Anthropic",
@@ -105720,7 +105720,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "代码、知识工作与长上下文",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:30Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "Anthropic",
@@ -105732,7 +105732,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "低延迟与高吞吐任务",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:30Z"
+      "verified_at": "2026-12-27T20:50:04Z"
     },
     {
       "provider": "Google",
@@ -105756,7 +105756,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "高质量快速推理与搜索增强",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:31Z"
+      "verified_at": "2026-12-27T20:50:05Z"
     },
     {
       "provider": "Google",
@@ -105768,7 +105768,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "翻译、数据处理与大规模调用",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:31Z"
+      "verified_at": "2026-12-27T20:50:05Z"
     },
     {
       "provider": "xAI",
@@ -105780,7 +105780,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "focus": "实时信息、代码与Agent",
       "url": "https://docs.x.ai/developers/grok-4-6",
       "price_status": "官方实时",
-      "verified_at": "2026-12-27T15:30:33Z"
+      "verified_at": "2026-12-27T20:50:05Z"
     },
     {
       "provider": "xAI",
@@ -105882,7 +105882,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "GPU、HBM与高速互连决定训练和推理基础设施供给",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "上游",
@@ -105898,7 +105898,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "先进制程扩产与设备订单反映算力资本开支兑现",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "中游",
@@ -105914,7 +105914,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "云增速、AI订单和资本开支回报率共同决定景气",
       "sample_size": 4,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "中游",
@@ -105930,7 +105930,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "数据中心负荷推动电源、电网与工程投资",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "中游",
@@ -105946,7 +105946,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "高功率机柜提升液冷渗透率和单柜价值量",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "下游",
@@ -105962,7 +105962,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "关注AI产品付费转化、席位扩张和利润兑现",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "下游",
@@ -105978,7 +105978,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "订单、自动化渗透率与量产节奏决定主题持续性",
       "sample_size": 2,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     },
     {
       "segment": "材料",
@@ -105994,7 +105994,7 @@ window.__ASSET_DASHBOARD_DATA__ = {
       "signal": "电气化需求与资源供给约束共同影响材料价值",
       "sample_size": 3,
       "method": "成分股行情自动计算",
-      "as_of": "2026-12-27T15:30:29Z"
+      "as_of": "2026-12-27T20:50:03Z"
     }
   ],
   "event_calendar": [
@@ -106229,8 +106229,8 @@ window.__ASSET_DASHBOARD_DATA__ = {
     "adjustment_note": "收益率使用数据提供方复权收盘价，以纳入分红与拆分影响；所有历史信号只使用信号日及以前数据。不同提供方复权与时区口径仍可能不同，近60个共同交易日同时核验价格与日收益偏差。",
     "etf_composition_note": "Twelve Data ETF成分、国别和资产配置接口需要Ultra/Enterprise等高阶套餐，当前免费方案不调用。"
   },
-  "pricing_generated_at": "2026-12-27T15:30:41Z",
-  "generated_at": "2026-12-27T15:30:41Z",
+  "pricing_generated_at": "2026-12-27T20:50:19Z",
+  "generated_at": "2026-12-27T20:50:19Z",
   "refresh_policy": {
     "workflow_cron": "23 */4 * * *",
     "description": "GitHub Actions 每4小时尝试更新；低频宏观源即使失败也保留上一版缓存。"
@@ -106239,138 +106239,138 @@ window.__ASSET_DASHBOARD_DATA__ = {
     {
       "key": "fmp_quotes",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:05Z",
-      "latency_ms": 12126
+      "updated_at": "2026-12-27T20:49:06Z",
+      "latency_ms": 7802
     },
     {
       "key": "ai_chain_quotes",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:06Z",
-      "latency_ms": 330
+      "updated_at": "2026-12-27T20:49:08Z",
+      "latency_ms": 1555
     },
     {
       "key": "ai_valuations",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:06Z",
+      "updated_at": "2026-12-27T20:49:08Z",
       "latency_ms": 0
     },
     {
       "key": "fred_macro",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:15Z",
-      "latency_ms": 8834
+      "updated_at": "2026-12-27T20:49:18Z",
+      "latency_ms": 9458
     },
     {
       "key": "eia_energy",
       "status": "cached",
-      "updated_at": "2026-12-27T06:11:37Z",
+      "updated_at": "2026-12-27T15:30:41Z",
       "message": "HTTPError"
     },
     {
       "key": "market_history",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:16Z",
+      "updated_at": "2026-12-27T20:49:19Z",
       "latency_ms": 0,
       "message": "主源：Twelve Data复权日线；近60日多源核验 15/15"
     },
     {
       "key": "twelve_fx",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:16Z",
-      "latency_ms": 456
+      "updated_at": "2026-12-27T20:49:19Z",
+      "latency_ms": 373
     },
     {
       "key": "commodity_market",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:32Z",
-      "latency_ms": 15157
+      "updated_at": "2026-12-27T20:49:33Z",
+      "latency_ms": 13756
     },
     {
       "key": "cftc_positions",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:32Z",
-      "latency_ms": 106
+      "updated_at": "2026-12-27T20:49:34Z",
+      "latency_ms": 84
     },
     {
       "key": "etf_fund_flows",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:49Z",
-      "latency_ms": 16736,
+      "updated_at": "2026-12-27T20:49:50Z",
+      "latency_ms": 16134,
       "message": "发行商覆盖 16/16；可计算 16/16；缓存 1"
     },
     {
       "key": "ici_weekly_flows",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:50Z",
-      "latency_ms": 235
+      "updated_at": "2026-12-27T20:49:51Z",
+      "latency_ms": 354
     },
     {
       "key": "tic_cross_border_flows",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:50Z",
-      "latency_ms": 239
+      "updated_at": "2026-12-27T20:49:51Z",
+      "latency_ms": 285
     },
     {
       "key": "event_calendar",
       "status": "online",
-      "updated_at": "2026-12-27T15:29:51Z",
-      "latency_ms": 983
+      "updated_at": "2026-12-27T20:49:52Z",
+      "latency_ms": 566
     },
     {
       "key": "gdelt_news",
       "status": "online",
-      "updated_at": "2026-12-27T15:30:28Z",
-      "latency_ms": 36433
+      "updated_at": "2026-12-27T20:50:03Z",
+      "latency_ms": 10473
     },
     {
       "key": "alpha_news",
       "status": "cached",
-      "updated_at": "2026-12-27T06:11:37Z",
+      "updated_at": "2026-12-27T15:30:41Z",
       "message": "ValueError"
     },
     {
       "key": "news_summary_zh",
       "status": "local",
-      "updated_at": "2026-12-27T15:30:29Z",
+      "updated_at": "2026-12-27T20:50:04Z",
       "message": "本地规则摘要 18 条；无需外部模型API"
     },
     {
       "key": "model_pricing_openai",
       "status": "baseline",
-      "updated_at": "2026-12-27T15:30:29Z",
+      "updated_at": "2026-12-27T20:50:04Z",
       "message": "官方基准价；官方页拒绝自动抓取"
     },
     {
       "key": "model_pricing_anthropic",
       "status": "online",
-      "updated_at": "2026-12-27T15:30:30Z",
-      "latency_ms": 858,
+      "updated_at": "2026-12-27T20:50:04Z",
+      "latency_ms": 255,
       "message": "parsed 4"
     },
     {
       "key": "model_pricing_google",
       "status": "online",
-      "updated_at": "2026-12-27T15:30:31Z",
-      "latency_ms": 840,
+      "updated_at": "2026-12-27T20:50:05Z",
+      "latency_ms": 341,
       "message": "parsed 2"
     },
     {
       "key": "model_pricing_xai",
       "status": "online",
-      "updated_at": "2026-12-27T15:30:33Z",
-      "latency_ms": 1648,
+      "updated_at": "2026-12-27T20:50:05Z",
+      "latency_ms": 504,
       "message": "parsed 1"
     },
     {
       "key": "model_pricing_mistral",
       "status": "cached",
-      "updated_at": "2026-12-27T15:30:34Z",
+      "updated_at": "2026-12-27T20:50:06Z",
       "message": "ValueError"
     },
     {
       "key": "model_pricing_deepseek",
       "status": "cached",
-      "updated_at": "2026-12-27T15:30:41Z",
+      "updated_at": "2026-12-27T20:50:18Z",
       "message": "ValueError"
     }
   ]
